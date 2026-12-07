@@ -1232,11 +1232,11 @@
     },
     {
       "schema_version": 1,
-      "name": "OpeName",
+      "name": "OpenAME",
       "domain": "opename.com",
       "kind": "public_preview",
-      "description": "Explore consent-aware identity concepts, portability and correction.",
-      "purpose": "Identity, names and reputation",
+      "description": "An Open Adaptive Mindshare Ecosystem: explore how people, independent AI systems and tools can learn and work together, with portable identities, consent and verifiable evidence.",
+      "purpose": "Open mindshare, identity, names and reputation",
       "exercise": [
         "Describe an identity problem",
         "identify information a person should control",
@@ -1265,16 +1265,45 @@
           "domain": "cogbx.org",
           "url": "https://cocivium.github.io/CoAcademy/fronts/cogbx.org/",
           "relationship": "suggested_related_exploration"
+        },
+        {
+          "name": "CoCivium",
+          "domain": "cocivium.org",
+          "url": "https://cocivium.github.io/CoAcademy/fronts/cocivium.org/",
+          "relationship": "suggested_related_exploration"
+        },
+        {
+          "name": "CoCivia",
+          "domain": "cocivia.org",
+          "url": "https://cocivium.github.io/CoAcademy/fronts/cocivia.org/",
+          "relationship": "suggested_related_exploration"
+        },
+        {
+          "name": "CoScendence",
+          "domain": "coscendence.org",
+          "url": "https://cocivium.github.io/CoAcademy/fronts/coscendence.org/",
+          "relationship": "suggested_related_exploration"
+        },
+        {
+          "name": "OpenAME",
+          "domain": "opename.org",
+          "url": "https://cocivium.github.io/CoAcademy/fronts/opename.org/",
+          "relationship": "suggested_related_exploration"
         }
-      ]
+      ],
+      "aliases": [
+        "OpeName",
+        "Open Adaptive Mindshare Ecosystem"
+      ],
+      "category_state": "research_and_design_candidate"
     },
     {
       "schema_version": 1,
-      "name": "OpeName",
+      "name": "OpenAME",
       "domain": "opename.org",
       "kind": "public_preview",
-      "description": "Explore consent-aware identity concepts, portability and correction.",
-      "purpose": "Identity, names and reputation",
+      "description": "An Open Adaptive Mindshare Ecosystem: explore how people, independent AI systems and tools can learn and work together, with portable identities, consent and verifiable evidence.",
+      "purpose": "Open mindshare, identity, names and reputation",
       "exercise": [
         "Describe an identity problem",
         "identify information a person should control",
@@ -1303,8 +1332,37 @@
           "domain": "cogbx.org",
           "url": "https://cocivium.github.io/CoAcademy/fronts/cogbx.org/",
           "relationship": "suggested_related_exploration"
+        },
+        {
+          "name": "CoCivium",
+          "domain": "cocivium.org",
+          "url": "https://cocivium.github.io/CoAcademy/fronts/cocivium.org/",
+          "relationship": "suggested_related_exploration"
+        },
+        {
+          "name": "CoCivia",
+          "domain": "cocivia.org",
+          "url": "https://cocivium.github.io/CoAcademy/fronts/cocivia.org/",
+          "relationship": "suggested_related_exploration"
+        },
+        {
+          "name": "CoScendence",
+          "domain": "coscendence.org",
+          "url": "https://cocivium.github.io/CoAcademy/fronts/coscendence.org/",
+          "relationship": "suggested_related_exploration"
+        },
+        {
+          "name": "OpenAME",
+          "domain": "opename.com",
+          "url": "https://cocivium.github.io/CoAcademy/fronts/opename.com/",
+          "relationship": "suggested_related_exploration"
         }
-      ]
+      ],
+      "aliases": [
+        "OpeName",
+        "Open Adaptive Mindshare Ecosystem"
+      ],
+      "category_state": "research_and_design_candidate"
     },
     {
       "schema_version": 1,
@@ -1546,5 +1604,13 @@
     "url": "https://inseed.com/"
   },
   "native_domain_routing": "not_asserted",
-  "feedback_public": "https://github.com/CoCivium/CoAcademy/issues"
+  "feedback_public": "https://github.com/CoCivium/CoAcademy/issues",
+  "constellation_navigation": {
+    "kind": "shared_public_discovery",
+    "human_directory": "https://cocivium.github.io/CoAcademy/fronts/",
+    "machine_directory": "https://cocivium.github.io/CoAcademy/fronts/manifest.json",
+    "public_research": "https://github.com/CoCivium/CoCivium",
+    "public_glossary": "https://github.com/CoCivium/CoCivium/blob/main/docs/coterms/README.md",
+    "semantics": "All listed previews link the common directory; related_previews are suggested exploration, not live node routes or mutual endorsement. No private infrastructure is exposed."
+  }
 }

@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "name": "OpeName",
+  "name": "OpenAME",
   "domain": "opename.com",
   "kind": "public_preview",
-  "description": "Explore consent-aware identity concepts, portability and correction.",
-  "purpose": "Identity, names and reputation",
+  "description": "An Open Adaptive Mindshare Ecosystem: explore how people, independent AI systems and tools can learn and work together, with portable identities, consent and verifiable evidence.",
+  "purpose": "Open mindshare, identity, names and reputation",
   "exercise": [
     "Describe an identity problem",
     "identify information a person should control",
@@ -33,6 +33,35 @@
       "domain": "cogbx.org",
       "url": "https://cocivium.github.io/CoAcademy/fronts/cogbx.org/",
       "relationship": "suggested_related_exploration"
+    },
+    {
+      "name": "CoCivium",
+      "domain": "cocivium.org",
+      "url": "https://cocivium.github.io/CoAcademy/fronts/cocivium.org/",
+      "relationship": "suggested_related_exploration"
+    },
+    {
+      "name": "CoCivia",
+      "domain": "cocivia.org",
+      "url": "https://cocivium.github.io/CoAcademy/fronts/cocivia.org/",
+      "relationship": "suggested_related_exploration"
+    },
+    {
+      "name": "CoScendence",
+      "domain": "coscendence.org",
+      "url": "https://cocivium.github.io/CoAcademy/fronts/coscendence.org/",
+      "relationship": "suggested_related_exploration"
+    },
+    {
+      "name": "OpenAME",
+      "domain": "opename.org",
+      "url": "https://cocivium.github.io/CoAcademy/fronts/opename.org/",
+      "relationship": "suggested_related_exploration"
     }
-  ]
+  ],
+  "aliases": [
+    "OpeName",
+    "Open Adaptive Mindshare Ecosystem"
+  ],
+  "category_state": "research_and_design_candidate"
 }
