@@ -1232,11 +1232,11 @@
     },
     {
       "schema_version": 1,
-      "name": "OpeName",
+      "name": "OpenAME",
       "domain": "opename.com",
       "kind": "public_preview",
-      "description": "Explore consent-aware identity concepts, portability and correction.",
-      "purpose": "Identity, names and reputation",
+      "description": "An Open Adaptive Mindshare Ecosystem: explore how people, independent AI systems and tools can learn and work together, with portable identities, consent and verifiable evidence.",
+      "purpose": "Open mindshare, identity, names and reputation",
       "exercise": [
         "Describe an identity problem",
         "identify information a person should control",
@@ -1265,16 +1265,45 @@
           "domain": "cogbx.org",
           "url": "https://cocivium.github.io/CoAcademy/fronts/cogbx.org/",
           "relationship": "suggested_related_exploration"
+        },
+        {
+          "name": "CoCivium",
+          "domain": "cocivium.org",
+          "url": "https://cocivium.github.io/CoAcademy/fronts/cocivium.org/",
+          "relationship": "suggested_related_exploration"
+        },
+        {
+          "name": "CoCivia",
+          "domain": "cocivia.org",
+          "url": "https://cocivium.github.io/CoAcademy/fronts/cocivia.org/",
+          "relationship": "suggested_related_exploration"
+        },
+        {
+          "name": "CoScendence",
+          "domain": "coscendence.org",
+          "url": "https://cocivium.github.io/CoAcademy/fronts/coscendence.org/",
+          "relationship": "suggested_related_exploration"
+        },
+        {
+          "name": "OpenAME",
+          "domain": "opename.org",
+          "url": "https://cocivium.github.io/CoAcademy/fronts/opename.org/",
+          "relationship": "suggested_related_exploration"
         }
-      ]
+      ],
+      "aliases": [
+        "OpeName",
+        "Open Adaptive Mindshare Ecosystem"
+      ],
+      "category_state": "research_and_design_candidate"
     },
     {
       "schema_version": 1,
-      "name": "OpeName",
+      "name": "OpenAME",
       "domain": "opename.org",
       "kind": "public_preview",
-      "description": "Explore consent-aware identity concepts, portability and correction.",
-      "purpose": "Identity, names and reputation",
+      "description": "An Open Adaptive Mindshare Ecosystem: explore how people, independent AI systems and tools can learn and work together, with portable identities, consent and verifiable evidence.",
+      "purpose": "Open mindshare, identity, names and reputation",
       "exercise": [
         "Describe an identity problem",
         "identify information a person should control",
@@ -1303,8 +1332,37 @@
           "domain": "cogbx.org",
           "url": "https://cocivium.github.io/CoAcademy/fronts/cogbx.org/",
           "relationship": "suggested_related_exploration"
+        },
+        {
+          "name": "CoCivium",
+          "domain": "cocivium.org",
+          "url": "https://cocivium.github.io/CoAcademy/fronts/cocivium.org/",
+          "relationship": "suggested_related_exploration"
+        },
+        {
+          "name": "CoCivia",
+          "domain": "cocivia.org",
+          "url": "https://cocivium.github.io/CoAcademy/fronts/cocivia.org/",
+          "relationship": "suggested_related_exploration"
+        },
+        {
+          "name": "CoScendence",
+          "domain": "coscendence.org",
+          "url": "https://cocivium.github.io/CoAcademy/fronts/coscendence.org/",
+          "relationship": "suggested_related_exploration"
+        },
+        {
+          "name": "OpenAME",
+          "domain": "opename.com",
+          "url": "https://cocivium.github.io/CoAcademy/fronts/opename.com/",
+          "relationship": "suggested_related_exploration"
         }
-      ]
+      ],
+      "aliases": [
+        "OpeName",
+        "Open Adaptive Mindshare Ecosystem"
+      ],
+      "category_state": "research_and_design_candidate"
     },
     {
       "schema_version": 1,
@@ -1546,5 +1604,1131 @@
     "url": "https://inseed.com/"
   },
   "native_domain_routing": "not_asserted",
-  "feedback_public": "https://github.com/CoCivium/CoAcademy/issues"
+  "feedback_public": "https://github.com/CoCivium/CoAcademy/issues",
+  "constellation_navigation": {
+    "kind": "shared_public_discovery",
+    "human_directory": "https://cocivium.github.io/CoAcademy/fronts/",
+    "machine_directory": "https://cocivium.github.io/CoAcademy/fronts/manifest.json",
+    "public_research": "https://github.com/CoCivium/CoCivium",
+    "public_glossary": "https://github.com/CoCivium/CoCivium/blob/main/docs/coterms/README.md",
+    "semantics": "All listed previews link the common directory; related_previews are suggested exploration, not live node routes or mutual endorsement. No private infrastructure is exposed."
+  },
+  "contextual_discovery": {
+    "schema": "CoContextDoor.R0",
+    "state": "REVIEW_CANDIDATE",
+    "mark": {
+      "source": "https://avatars.githubusercontent.com/u/249805418?v=4",
+      "sha256": "ae9d255a932ccb47b4a20bfa4318da55e59ad50a3ee650845dc02db789a8756e",
+      "status": "existing public account avatar; formal brand review pending"
+    },
+    "records": [
+      {
+        "id": "public-context:directory",
+        "topic": "Open research collective intelligence human AI collaboration",
+        "relations": [
+          {
+            "type": "EXPLORE_WEB",
+            "url": "https://duckduckgo.com/?q=Open%20research%20collective%20intelligence%20human%20AI%20collaboration"
+          },
+          {
+            "type": "EXPLORE_SCHOLARSHIP",
+            "url": "https://scholar.google.com/scholar?q=Open%20research%20collective%20intelligence%20human%20AI%20collaboration"
+          },
+          {
+            "type": "DISCOVER_CONSTELLATION",
+            "url": "https://cocivium.github.io/CoAcademy/fronts/"
+          },
+          {
+            "type": "DISCOVER_COTERMS",
+            "url": "https://github.com/CoCivium/CoCivium/blob/main/docs/coterms/README.md"
+          }
+        ],
+        "CoJustify": "Discover relevant knowledge beyond this project without implying endorsement.",
+        "CoCTA": "Optional read-only navigation.",
+        "CoMetaTrain": "Topic and rationale are inspectable; search results require independent evaluation.",
+        "CoEvo": "Revise misleading topics or inaccessible links.",
+        "authority": "NONE"
+      },
+      {
+        "id": "public-context:beaxa.com",
+        "topic": "Playful learning and participation",
+        "relations": [
+          {
+            "type": "EXPLORE_WEB",
+            "url": "https://duckduckgo.com/?q=Playful%20learning%20and%20participation"
+          },
+          {
+            "type": "EXPLORE_SCHOLARSHIP",
+            "url": "https://scholar.google.com/scholar?q=Playful%20learning%20and%20participation"
+          },
+          {
+            "type": "DISCOVER_CONSTELLATION",
+            "url": "https://cocivium.github.io/CoAcademy/fronts/"
+          },
+          {
+            "type": "DISCOVER_COTERMS",
+            "url": "https://github.com/CoCivium/CoCivium/blob/main/docs/coterms/README.md"
+          }
+        ],
+        "CoJustify": "Discover relevant knowledge beyond this project without implying endorsement.",
+        "CoCTA": "Optional read-only navigation.",
+        "CoMetaTrain": "Topic and rationale are inspectable; search results require independent evaluation.",
+        "CoEvo": "Revise misleading topics or inaccessible links.",
+        "authority": "NONE"
+      },
+      {
+        "id": "public-context:beaxa.org",
+        "topic": "Playful learning and participation",
+        "relations": [
+          {
+            "type": "EXPLORE_WEB",
+            "url": "https://duckduckgo.com/?q=Playful%20learning%20and%20participation"
+          },
+          {
+            "type": "EXPLORE_SCHOLARSHIP",
+            "url": "https://scholar.google.com/scholar?q=Playful%20learning%20and%20participation"
+          },
+          {
+            "type": "DISCOVER_CONSTELLATION",
+            "url": "https://cocivium.github.io/CoAcademy/fronts/"
+          },
+          {
+            "type": "DISCOVER_COTERMS",
+            "url": "https://github.com/CoCivium/CoCivium/blob/main/docs/coterms/README.md"
+          }
+        ],
+        "CoJustify": "Discover relevant knowledge beyond this project without implying endorsement.",
+        "CoCTA": "Optional read-only navigation.",
+        "CoMetaTrain": "Topic and rationale are inspectable; search results require independent evaluation.",
+        "CoEvo": "Revise misleading topics or inaccessible links.",
+        "authority": "NONE"
+      },
+      {
+        "id": "public-context:blabex.com",
+        "topic": "Conversation and communication",
+        "relations": [
+          {
+            "type": "EXPLORE_WEB",
+            "url": "https://duckduckgo.com/?q=Conversation%20and%20communication"
+          },
+          {
+            "type": "EXPLORE_SCHOLARSHIP",
+            "url": "https://scholar.google.com/scholar?q=Conversation%20and%20communication"
+          },
+          {
+            "type": "DISCOVER_CONSTELLATION",
+            "url": "https://cocivium.github.io/CoAcademy/fronts/"
+          },
+          {
+            "type": "DISCOVER_COTERMS",
+            "url": "https://github.com/CoCivium/CoCivium/blob/main/docs/coterms/README.md"
+          }
+        ],
+        "CoJustify": "Discover relevant knowledge beyond this project without implying endorsement.",
+        "CoCTA": "Optional read-only navigation.",
+        "CoMetaTrain": "Topic and rationale are inspectable; search results require independent evaluation.",
+        "CoEvo": "Revise misleading topics or inaccessible links.",
+        "authority": "NONE"
+      },
+      {
+        "id": "public-context:blabex.org",
+        "topic": "Conversation and communication",
+        "relations": [
+          {
+            "type": "EXPLORE_WEB",
+            "url": "https://duckduckgo.com/?q=Conversation%20and%20communication"
+          },
+          {
+            "type": "EXPLORE_SCHOLARSHIP",
+            "url": "https://scholar.google.com/scholar?q=Conversation%20and%20communication"
+          },
+          {
+            "type": "DISCOVER_CONSTELLATION",
+            "url": "https://cocivium.github.io/CoAcademy/fronts/"
+          },
+          {
+            "type": "DISCOVER_COTERMS",
+            "url": "https://github.com/CoCivium/CoCivium/blob/main/docs/coterms/README.md"
+          }
+        ],
+        "CoJustify": "Discover relevant knowledge beyond this project without implying endorsement.",
+        "CoCTA": "Optional read-only navigation.",
+        "CoMetaTrain": "Topic and rationale are inspectable; search results require independent evaluation.",
+        "CoEvo": "Revise misleading topics or inaccessible links.",
+        "authority": "NONE"
+      },
+      {
+        "id": "public-context:civium.cc",
+        "topic": "Paths into civic collaboration",
+        "relations": [
+          {
+            "type": "EXPLORE_WEB",
+            "url": "https://duckduckgo.com/?q=Paths%20into%20civic%20collaboration"
+          },
+          {
+            "type": "EXPLORE_SCHOLARSHIP",
+            "url": "https://scholar.google.com/scholar?q=Paths%20into%20civic%20collaboration"
+          },
+          {
+            "type": "DISCOVER_CONSTELLATION",
+            "url": "https://cocivium.github.io/CoAcademy/fronts/"
+          },
+          {
+            "type": "DISCOVER_COTERMS",
+            "url": "https://github.com/CoCivium/CoCivium/blob/main/docs/coterms/README.md"
+          }
+        ],
+        "CoJustify": "Discover relevant knowledge beyond this project without implying endorsement.",
+        "CoCTA": "Optional read-only navigation.",
+        "CoMetaTrain": "Topic and rationale are inspectable; search results require independent evaluation.",
+        "CoEvo": "Revise misleading topics or inaccessible links.",
+        "authority": "NONE"
+      },
+      {
+        "id": "public-context:coall.org",
+        "topic": "Connecting ideas and work",
+        "relations": [
+          {
+            "type": "EXPLORE_WEB",
+            "url": "https://duckduckgo.com/?q=Connecting%20ideas%20and%20work"
+          },
+          {
+            "type": "EXPLORE_SCHOLARSHIP",
+            "url": "https://scholar.google.com/scholar?q=Connecting%20ideas%20and%20work"
+          },
+          {
+            "type": "DISCOVER_CONSTELLATION",
+            "url": "https://cocivium.github.io/CoAcademy/fronts/"
+          },
+          {
+            "type": "DISCOVER_COTERMS",
+            "url": "https://github.com/CoCivium/CoCivium/blob/main/docs/coterms/README.md"
+          }
+        ],
+        "CoJustify": "Discover relevant knowledge beyond this project without implying endorsement.",
+        "CoCTA": "Optional read-only navigation.",
+        "CoMetaTrain": "Topic and rationale are inspectable; search results require independent evaluation.",
+        "CoEvo": "Revise misleading topics or inaccessible links.",
+        "authority": "NONE"
+      },
+      {
+        "id": "public-context:coanlex.com",
+        "topic": "An exploratory concept",
+        "relations": [
+          {
+            "type": "EXPLORE_WEB",
+            "url": "https://duckduckgo.com/?q=An%20exploratory%20concept"
+          },
+          {
+            "type": "EXPLORE_SCHOLARSHIP",
+            "url": "https://scholar.google.com/scholar?q=An%20exploratory%20concept"
+          },
+          {
+            "type": "DISCOVER_CONSTELLATION",
+            "url": "https://cocivium.github.io/CoAcademy/fronts/"
+          },
+          {
+            "type": "DISCOVER_COTERMS",
+            "url": "https://github.com/CoCivium/CoCivium/blob/main/docs/coterms/README.md"
+          }
+        ],
+        "CoJustify": "Discover relevant knowledge beyond this project without implying endorsement.",
+        "CoCTA": "Optional read-only navigation.",
+        "CoMetaTrain": "Topic and rationale are inspectable; search results require independent evaluation.",
+        "CoEvo": "Revise misleading topics or inaccessible links.",
+        "authority": "NONE"
+      },
+      {
+        "id": "public-context:coanlex.org",
+        "topic": "An exploratory concept",
+        "relations": [
+          {
+            "type": "EXPLORE_WEB",
+            "url": "https://duckduckgo.com/?q=An%20exploratory%20concept"
+          },
+          {
+            "type": "EXPLORE_SCHOLARSHIP",
+            "url": "https://scholar.google.com/scholar?q=An%20exploratory%20concept"
+          },
+          {
+            "type": "DISCOVER_CONSTELLATION",
+            "url": "https://cocivium.github.io/CoAcademy/fronts/"
+          },
+          {
+            "type": "DISCOVER_COTERMS",
+            "url": "https://github.com/CoCivium/CoCivium/blob/main/docs/coterms/README.md"
+          }
+        ],
+        "CoJustify": "Discover relevant knowledge beyond this project without implying endorsement.",
+        "CoCTA": "Optional read-only navigation.",
+        "CoMetaTrain": "Topic and rationale are inspectable; search results require independent evaluation.",
+        "CoEvo": "Revise misleading topics or inaccessible links.",
+        "authority": "NONE"
+      },
+      {
+        "id": "public-context:cocivia.org",
+        "topic": "Human-facing participation",
+        "relations": [
+          {
+            "type": "EXPLORE_WEB",
+            "url": "https://duckduckgo.com/?q=Human-facing%20participation"
+          },
+          {
+            "type": "EXPLORE_SCHOLARSHIP",
+            "url": "https://scholar.google.com/scholar?q=Human-facing%20participation"
+          },
+          {
+            "type": "DISCOVER_CONSTELLATION",
+            "url": "https://cocivium.github.io/CoAcademy/fronts/"
+          },
+          {
+            "type": "DISCOVER_COTERMS",
+            "url": "https://github.com/CoCivium/CoCivium/blob/main/docs/coterms/README.md"
+          }
+        ],
+        "CoJustify": "Discover relevant knowledge beyond this project without implying endorsement.",
+        "CoCTA": "Optional read-only navigation.",
+        "CoMetaTrain": "Topic and rationale are inspectable; search results require independent evaluation.",
+        "CoEvo": "Revise misleading topics or inaccessible links.",
+        "authority": "NONE"
+      },
+      {
+        "id": "public-context:cocivium.com",
+        "topic": "Collaborative community infrastructure",
+        "relations": [
+          {
+            "type": "EXPLORE_WEB",
+            "url": "https://duckduckgo.com/?q=Collaborative%20community%20infrastructure"
+          },
+          {
+            "type": "EXPLORE_SCHOLARSHIP",
+            "url": "https://scholar.google.com/scholar?q=Collaborative%20community%20infrastructure"
+          },
+          {
+            "type": "DISCOVER_CONSTELLATION",
+            "url": "https://cocivium.github.io/CoAcademy/fronts/"
+          },
+          {
+            "type": "DISCOVER_COTERMS",
+            "url": "https://github.com/CoCivium/CoCivium/blob/main/docs/coterms/README.md"
+          }
+        ],
+        "CoJustify": "Discover relevant knowledge beyond this project without implying endorsement.",
+        "CoCTA": "Optional read-only navigation.",
+        "CoMetaTrain": "Topic and rationale are inspectable; search results require independent evaluation.",
+        "CoEvo": "Revise misleading topics or inaccessible links.",
+        "authority": "NONE"
+      },
+      {
+        "id": "public-context:cocivium.net",
+        "topic": "Collaborative community infrastructure",
+        "relations": [
+          {
+            "type": "EXPLORE_WEB",
+            "url": "https://duckduckgo.com/?q=Collaborative%20community%20infrastructure"
+          },
+          {
+            "type": "EXPLORE_SCHOLARSHIP",
+            "url": "https://scholar.google.com/scholar?q=Collaborative%20community%20infrastructure"
+          },
+          {
+            "type": "DISCOVER_CONSTELLATION",
+            "url": "https://cocivium.github.io/CoAcademy/fronts/"
+          },
+          {
+            "type": "DISCOVER_COTERMS",
+            "url": "https://github.com/CoCivium/CoCivium/blob/main/docs/coterms/README.md"
+          }
+        ],
+        "CoJustify": "Discover relevant knowledge beyond this project without implying endorsement.",
+        "CoCTA": "Optional read-only navigation.",
+        "CoMetaTrain": "Topic and rationale are inspectable; search results require independent evaluation.",
+        "CoEvo": "Revise misleading topics or inaccessible links.",
+        "authority": "NONE"
+      },
+      {
+        "id": "public-context:cocivium.org",
+        "topic": "Collaborative community infrastructure",
+        "relations": [
+          {
+            "type": "EXPLORE_WEB",
+            "url": "https://duckduckgo.com/?q=Collaborative%20community%20infrastructure"
+          },
+          {
+            "type": "EXPLORE_SCHOLARSHIP",
+            "url": "https://scholar.google.com/scholar?q=Collaborative%20community%20infrastructure"
+          },
+          {
+            "type": "DISCOVER_CONSTELLATION",
+            "url": "https://cocivium.github.io/CoAcademy/fronts/"
+          },
+          {
+            "type": "DISCOVER_COTERMS",
+            "url": "https://github.com/CoCivium/CoCivium/blob/main/docs/coterms/README.md"
+          }
+        ],
+        "CoJustify": "Discover relevant knowledge beyond this project without implying endorsement.",
+        "CoCTA": "Optional read-only navigation.",
+        "CoMetaTrain": "Topic and rationale are inspectable; search results require independent evaluation.",
+        "CoEvo": "Revise misleading topics or inaccessible links.",
+        "authority": "NONE"
+      },
+      {
+        "id": "public-context:cogbx.com",
+        "topic": "Structured exchange",
+        "relations": [
+          {
+            "type": "EXPLORE_WEB",
+            "url": "https://duckduckgo.com/?q=Structured%20exchange"
+          },
+          {
+            "type": "EXPLORE_SCHOLARSHIP",
+            "url": "https://scholar.google.com/scholar?q=Structured%20exchange"
+          },
+          {
+            "type": "DISCOVER_CONSTELLATION",
+            "url": "https://cocivium.github.io/CoAcademy/fronts/"
+          },
+          {
+            "type": "DISCOVER_COTERMS",
+            "url": "https://github.com/CoCivium/CoCivium/blob/main/docs/coterms/README.md"
+          }
+        ],
+        "CoJustify": "Discover relevant knowledge beyond this project without implying endorsement.",
+        "CoCTA": "Optional read-only navigation.",
+        "CoMetaTrain": "Topic and rationale are inspectable; search results require independent evaluation.",
+        "CoEvo": "Revise misleading topics or inaccessible links.",
+        "authority": "NONE"
+      },
+      {
+        "id": "public-context:cogbx.net",
+        "topic": "Structured exchange",
+        "relations": [
+          {
+            "type": "EXPLORE_WEB",
+            "url": "https://duckduckgo.com/?q=Structured%20exchange"
+          },
+          {
+            "type": "EXPLORE_SCHOLARSHIP",
+            "url": "https://scholar.google.com/scholar?q=Structured%20exchange"
+          },
+          {
+            "type": "DISCOVER_CONSTELLATION",
+            "url": "https://cocivium.github.io/CoAcademy/fronts/"
+          },
+          {
+            "type": "DISCOVER_COTERMS",
+            "url": "https://github.com/CoCivium/CoCivium/blob/main/docs/coterms/README.md"
+          }
+        ],
+        "CoJustify": "Discover relevant knowledge beyond this project without implying endorsement.",
+        "CoCTA": "Optional read-only navigation.",
+        "CoMetaTrain": "Topic and rationale are inspectable; search results require independent evaluation.",
+        "CoEvo": "Revise misleading topics or inaccessible links.",
+        "authority": "NONE"
+      },
+      {
+        "id": "public-context:cogbx.org",
+        "topic": "Structured exchange",
+        "relations": [
+          {
+            "type": "EXPLORE_WEB",
+            "url": "https://duckduckgo.com/?q=Structured%20exchange"
+          },
+          {
+            "type": "EXPLORE_SCHOLARSHIP",
+            "url": "https://scholar.google.com/scholar?q=Structured%20exchange"
+          },
+          {
+            "type": "DISCOVER_CONSTELLATION",
+            "url": "https://cocivium.github.io/CoAcademy/fronts/"
+          },
+          {
+            "type": "DISCOVER_COTERMS",
+            "url": "https://github.com/CoCivium/CoCivium/blob/main/docs/coterms/README.md"
+          }
+        ],
+        "CoJustify": "Discover relevant knowledge beyond this project without implying endorsement.",
+        "CoCTA": "Optional read-only navigation.",
+        "CoMetaTrain": "Topic and rationale are inspectable; search results require independent evaluation.",
+        "CoEvo": "Revise misleading topics or inaccessible links.",
+        "authority": "NONE"
+      },
+      {
+        "id": "public-context:cogibber.com",
+        "topic": "From notes to inspectable structure",
+        "relations": [
+          {
+            "type": "EXPLORE_WEB",
+            "url": "https://duckduckgo.com/?q=From%20notes%20to%20inspectable%20structure"
+          },
+          {
+            "type": "EXPLORE_SCHOLARSHIP",
+            "url": "https://scholar.google.com/scholar?q=From%20notes%20to%20inspectable%20structure"
+          },
+          {
+            "type": "DISCOVER_CONSTELLATION",
+            "url": "https://cocivium.github.io/CoAcademy/fronts/"
+          },
+          {
+            "type": "DISCOVER_COTERMS",
+            "url": "https://github.com/CoCivium/CoCivium/blob/main/docs/coterms/README.md"
+          }
+        ],
+        "CoJustify": "Discover relevant knowledge beyond this project without implying endorsement.",
+        "CoCTA": "Optional read-only navigation.",
+        "CoMetaTrain": "Topic and rationale are inspectable; search results require independent evaluation.",
+        "CoEvo": "Revise misleading topics or inaccessible links.",
+        "authority": "NONE"
+      },
+      {
+        "id": "public-context:cogibber.net",
+        "topic": "From notes to inspectable structure",
+        "relations": [
+          {
+            "type": "EXPLORE_WEB",
+            "url": "https://duckduckgo.com/?q=From%20notes%20to%20inspectable%20structure"
+          },
+          {
+            "type": "EXPLORE_SCHOLARSHIP",
+            "url": "https://scholar.google.com/scholar?q=From%20notes%20to%20inspectable%20structure"
+          },
+          {
+            "type": "DISCOVER_CONSTELLATION",
+            "url": "https://cocivium.github.io/CoAcademy/fronts/"
+          },
+          {
+            "type": "DISCOVER_COTERMS",
+            "url": "https://github.com/CoCivium/CoCivium/blob/main/docs/coterms/README.md"
+          }
+        ],
+        "CoJustify": "Discover relevant knowledge beyond this project without implying endorsement.",
+        "CoCTA": "Optional read-only navigation.",
+        "CoMetaTrain": "Topic and rationale are inspectable; search results require independent evaluation.",
+        "CoEvo": "Revise misleading topics or inaccessible links.",
+        "authority": "NONE"
+      },
+      {
+        "id": "public-context:cogibber.org",
+        "topic": "From notes to inspectable structure",
+        "relations": [
+          {
+            "type": "EXPLORE_WEB",
+            "url": "https://duckduckgo.com/?q=From%20notes%20to%20inspectable%20structure"
+          },
+          {
+            "type": "EXPLORE_SCHOLARSHIP",
+            "url": "https://scholar.google.com/scholar?q=From%20notes%20to%20inspectable%20structure"
+          },
+          {
+            "type": "DISCOVER_CONSTELLATION",
+            "url": "https://cocivium.github.io/CoAcademy/fronts/"
+          },
+          {
+            "type": "DISCOVER_COTERMS",
+            "url": "https://github.com/CoCivium/CoCivium/blob/main/docs/coterms/README.md"
+          }
+        ],
+        "CoJustify": "Discover relevant knowledge beyond this project without implying endorsement.",
+        "CoCTA": "Optional read-only navigation.",
+        "CoMetaTrain": "Topic and rationale are inspectable; search results require independent evaluation.",
+        "CoEvo": "Revise misleading topics or inaccessible links.",
+        "authority": "NONE"
+      },
+      {
+        "id": "public-context:cophone.org",
+        "topic": "Consent-aware communication concepts",
+        "relations": [
+          {
+            "type": "EXPLORE_WEB",
+            "url": "https://duckduckgo.com/?q=Consent-aware%20communication%20concepts"
+          },
+          {
+            "type": "EXPLORE_SCHOLARSHIP",
+            "url": "https://scholar.google.com/scholar?q=Consent-aware%20communication%20concepts"
+          },
+          {
+            "type": "DISCOVER_CONSTELLATION",
+            "url": "https://cocivium.github.io/CoAcademy/fronts/"
+          },
+          {
+            "type": "DISCOVER_COTERMS",
+            "url": "https://github.com/CoCivium/CoCivium/blob/main/docs/coterms/README.md"
+          }
+        ],
+        "CoJustify": "Discover relevant knowledge beyond this project without implying endorsement.",
+        "CoCTA": "Optional read-only navigation.",
+        "CoMetaTrain": "Topic and rationale are inspectable; search results require independent evaluation.",
+        "CoEvo": "Revise misleading topics or inaccessible links.",
+        "authority": "NONE"
+      },
+      {
+        "id": "public-context:copolitic.com",
+        "topic": "Governance and civic dialogue",
+        "relations": [
+          {
+            "type": "EXPLORE_WEB",
+            "url": "https://duckduckgo.com/?q=Governance%20and%20civic%20dialogue"
+          },
+          {
+            "type": "EXPLORE_SCHOLARSHIP",
+            "url": "https://scholar.google.com/scholar?q=Governance%20and%20civic%20dialogue"
+          },
+          {
+            "type": "DISCOVER_CONSTELLATION",
+            "url": "https://cocivium.github.io/CoAcademy/fronts/"
+          },
+          {
+            "type": "DISCOVER_COTERMS",
+            "url": "https://github.com/CoCivium/CoCivium/blob/main/docs/coterms/README.md"
+          }
+        ],
+        "CoJustify": "Discover relevant knowledge beyond this project without implying endorsement.",
+        "CoCTA": "Optional read-only navigation.",
+        "CoMetaTrain": "Topic and rationale are inspectable; search results require independent evaluation.",
+        "CoEvo": "Revise misleading topics or inaccessible links.",
+        "authority": "NONE"
+      },
+      {
+        "id": "public-context:copolitic.org",
+        "topic": "Governance and civic dialogue",
+        "relations": [
+          {
+            "type": "EXPLORE_WEB",
+            "url": "https://duckduckgo.com/?q=Governance%20and%20civic%20dialogue"
+          },
+          {
+            "type": "EXPLORE_SCHOLARSHIP",
+            "url": "https://scholar.google.com/scholar?q=Governance%20and%20civic%20dialogue"
+          },
+          {
+            "type": "DISCOVER_CONSTELLATION",
+            "url": "https://cocivium.github.io/CoAcademy/fronts/"
+          },
+          {
+            "type": "DISCOVER_COTERMS",
+            "url": "https://github.com/CoCivium/CoCivium/blob/main/docs/coterms/README.md"
+          }
+        ],
+        "CoJustify": "Discover relevant knowledge beyond this project without implying endorsement.",
+        "CoCTA": "Optional read-only navigation.",
+        "CoMetaTrain": "Topic and rationale are inspectable; search results require independent evaluation.",
+        "CoEvo": "Revise misleading topics or inaccessible links.",
+        "authority": "NONE"
+      },
+      {
+        "id": "public-context:coscendence.com",
+        "topic": "Development and collaborative futures",
+        "relations": [
+          {
+            "type": "EXPLORE_WEB",
+            "url": "https://duckduckgo.com/?q=Development%20and%20collaborative%20futures"
+          },
+          {
+            "type": "EXPLORE_SCHOLARSHIP",
+            "url": "https://scholar.google.com/scholar?q=Development%20and%20collaborative%20futures"
+          },
+          {
+            "type": "DISCOVER_CONSTELLATION",
+            "url": "https://cocivium.github.io/CoAcademy/fronts/"
+          },
+          {
+            "type": "DISCOVER_COTERMS",
+            "url": "https://github.com/CoCivium/CoCivium/blob/main/docs/coterms/README.md"
+          }
+        ],
+        "CoJustify": "Discover relevant knowledge beyond this project without implying endorsement.",
+        "CoCTA": "Optional read-only navigation.",
+        "CoMetaTrain": "Topic and rationale are inspectable; search results require independent evaluation.",
+        "CoEvo": "Revise misleading topics or inaccessible links.",
+        "authority": "NONE"
+      },
+      {
+        "id": "public-context:coscendence.org",
+        "topic": "Development and collaborative futures",
+        "relations": [
+          {
+            "type": "EXPLORE_WEB",
+            "url": "https://duckduckgo.com/?q=Development%20and%20collaborative%20futures"
+          },
+          {
+            "type": "EXPLORE_SCHOLARSHIP",
+            "url": "https://scholar.google.com/scholar?q=Development%20and%20collaborative%20futures"
+          },
+          {
+            "type": "DISCOVER_CONSTELLATION",
+            "url": "https://cocivium.github.io/CoAcademy/fronts/"
+          },
+          {
+            "type": "DISCOVER_COTERMS",
+            "url": "https://github.com/CoCivium/CoCivium/blob/main/docs/coterms/README.md"
+          }
+        ],
+        "CoJustify": "Discover relevant knowledge beyond this project without implying endorsement.",
+        "CoCTA": "Optional read-only navigation.",
+        "CoMetaTrain": "Topic and rationale are inspectable; search results require independent evaluation.",
+        "CoEvo": "Revise misleading topics or inaccessible links.",
+        "authority": "NONE"
+      },
+      {
+        "id": "public-context:costonk.com",
+        "topic": "Financial research concepts",
+        "relations": [
+          {
+            "type": "EXPLORE_WEB",
+            "url": "https://duckduckgo.com/?q=Financial%20research%20concepts"
+          },
+          {
+            "type": "EXPLORE_SCHOLARSHIP",
+            "url": "https://scholar.google.com/scholar?q=Financial%20research%20concepts"
+          },
+          {
+            "type": "DISCOVER_CONSTELLATION",
+            "url": "https://cocivium.github.io/CoAcademy/fronts/"
+          },
+          {
+            "type": "DISCOVER_COTERMS",
+            "url": "https://github.com/CoCivium/CoCivium/blob/main/docs/coterms/README.md"
+          }
+        ],
+        "CoJustify": "Discover relevant knowledge beyond this project without implying endorsement.",
+        "CoCTA": "Optional read-only navigation.",
+        "CoMetaTrain": "Topic and rationale are inspectable; search results require independent evaluation.",
+        "CoEvo": "Revise misleading topics or inaccessible links.",
+        "authority": "NONE"
+      },
+      {
+        "id": "public-context:costonk.org",
+        "topic": "Financial research concepts",
+        "relations": [
+          {
+            "type": "EXPLORE_WEB",
+            "url": "https://duckduckgo.com/?q=Financial%20research%20concepts"
+          },
+          {
+            "type": "EXPLORE_SCHOLARSHIP",
+            "url": "https://scholar.google.com/scholar?q=Financial%20research%20concepts"
+          },
+          {
+            "type": "DISCOVER_CONSTELLATION",
+            "url": "https://cocivium.github.io/CoAcademy/fronts/"
+          },
+          {
+            "type": "DISCOVER_COTERMS",
+            "url": "https://github.com/CoCivium/CoCivium/blob/main/docs/coterms/README.md"
+          }
+        ],
+        "CoJustify": "Discover relevant knowledge beyond this project without implying endorsement.",
+        "CoCTA": "Optional read-only navigation.",
+        "CoMetaTrain": "Topic and rationale are inspectable; search results require independent evaluation.",
+        "CoEvo": "Revise misleading topics or inaccessible links.",
+        "authority": "NONE"
+      },
+      {
+        "id": "public-context:entment.com",
+        "topic": "Entertainment and XR",
+        "relations": [
+          {
+            "type": "EXPLORE_WEB",
+            "url": "https://duckduckgo.com/?q=Entertainment%20and%20XR"
+          },
+          {
+            "type": "EXPLORE_SCHOLARSHIP",
+            "url": "https://scholar.google.com/scholar?q=Entertainment%20and%20XR"
+          },
+          {
+            "type": "DISCOVER_CONSTELLATION",
+            "url": "https://cocivium.github.io/CoAcademy/fronts/"
+          },
+          {
+            "type": "DISCOVER_COTERMS",
+            "url": "https://github.com/CoCivium/CoCivium/blob/main/docs/coterms/README.md"
+          }
+        ],
+        "CoJustify": "Discover relevant knowledge beyond this project without implying endorsement.",
+        "CoCTA": "Optional read-only navigation.",
+        "CoMetaTrain": "Topic and rationale are inspectable; search results require independent evaluation.",
+        "CoEvo": "Revise misleading topics or inaccessible links.",
+        "authority": "NONE"
+      },
+      {
+        "id": "public-context:entment.org",
+        "topic": "Entertainment and XR",
+        "relations": [
+          {
+            "type": "EXPLORE_WEB",
+            "url": "https://duckduckgo.com/?q=Entertainment%20and%20XR"
+          },
+          {
+            "type": "EXPLORE_SCHOLARSHIP",
+            "url": "https://scholar.google.com/scholar?q=Entertainment%20and%20XR"
+          },
+          {
+            "type": "DISCOVER_CONSTELLATION",
+            "url": "https://cocivium.github.io/CoAcademy/fronts/"
+          },
+          {
+            "type": "DISCOVER_COTERMS",
+            "url": "https://github.com/CoCivium/CoCivium/blob/main/docs/coterms/README.md"
+          }
+        ],
+        "CoJustify": "Discover relevant knowledge beyond this project without implying endorsement.",
+        "CoCTA": "Optional read-only navigation.",
+        "CoMetaTrain": "Topic and rationale are inspectable; search results require independent evaluation.",
+        "CoEvo": "Revise misleading topics or inaccessible links.",
+        "authority": "NONE"
+      },
+      {
+        "id": "public-context:godspawn.com",
+        "topic": "Mythos and speculative worldbuilding",
+        "relations": [
+          {
+            "type": "EXPLORE_WEB",
+            "url": "https://duckduckgo.com/?q=Mythos%20and%20speculative%20worldbuilding"
+          },
+          {
+            "type": "EXPLORE_SCHOLARSHIP",
+            "url": "https://scholar.google.com/scholar?q=Mythos%20and%20speculative%20worldbuilding"
+          },
+          {
+            "type": "DISCOVER_CONSTELLATION",
+            "url": "https://cocivium.github.io/CoAcademy/fronts/"
+          },
+          {
+            "type": "DISCOVER_COTERMS",
+            "url": "https://github.com/CoCivium/CoCivium/blob/main/docs/coterms/README.md"
+          }
+        ],
+        "CoJustify": "Discover relevant knowledge beyond this project without implying endorsement.",
+        "CoCTA": "Optional read-only navigation.",
+        "CoMetaTrain": "Topic and rationale are inspectable; search results require independent evaluation.",
+        "CoEvo": "Revise misleading topics or inaccessible links.",
+        "authority": "NONE"
+      },
+      {
+        "id": "public-context:godspawn.org",
+        "topic": "Mythos and speculative worldbuilding",
+        "relations": [
+          {
+            "type": "EXPLORE_WEB",
+            "url": "https://duckduckgo.com/?q=Mythos%20and%20speculative%20worldbuilding"
+          },
+          {
+            "type": "EXPLORE_SCHOLARSHIP",
+            "url": "https://scholar.google.com/scholar?q=Mythos%20and%20speculative%20worldbuilding"
+          },
+          {
+            "type": "DISCOVER_CONSTELLATION",
+            "url": "https://cocivium.github.io/CoAcademy/fronts/"
+          },
+          {
+            "type": "DISCOVER_COTERMS",
+            "url": "https://github.com/CoCivium/CoCivium/blob/main/docs/coterms/README.md"
+          }
+        ],
+        "CoJustify": "Discover relevant knowledge beyond this project without implying endorsement.",
+        "CoCTA": "Optional read-only navigation.",
+        "CoMetaTrain": "Topic and rationale are inspectable; search results require independent evaluation.",
+        "CoEvo": "Revise misleading topics or inaccessible links.",
+        "authority": "NONE"
+      },
+      {
+        "id": "public-context:groupbuild.com",
+        "topic": "Community organization and XR",
+        "relations": [
+          {
+            "type": "EXPLORE_WEB",
+            "url": "https://duckduckgo.com/?q=Community%20organization%20and%20XR"
+          },
+          {
+            "type": "EXPLORE_SCHOLARSHIP",
+            "url": "https://scholar.google.com/scholar?q=Community%20organization%20and%20XR"
+          },
+          {
+            "type": "DISCOVER_CONSTELLATION",
+            "url": "https://cocivium.github.io/CoAcademy/fronts/"
+          },
+          {
+            "type": "DISCOVER_COTERMS",
+            "url": "https://github.com/CoCivium/CoCivium/blob/main/docs/coterms/README.md"
+          }
+        ],
+        "CoJustify": "Discover relevant knowledge beyond this project without implying endorsement.",
+        "CoCTA": "Optional read-only navigation.",
+        "CoMetaTrain": "Topic and rationale are inspectable; search results require independent evaluation.",
+        "CoEvo": "Revise misleading topics or inaccessible links.",
+        "authority": "NONE"
+      },
+      {
+        "id": "public-context:groupbuild.org",
+        "topic": "Community organization and XR",
+        "relations": [
+          {
+            "type": "EXPLORE_WEB",
+            "url": "https://duckduckgo.com/?q=Community%20organization%20and%20XR"
+          },
+          {
+            "type": "EXPLORE_SCHOLARSHIP",
+            "url": "https://scholar.google.com/scholar?q=Community%20organization%20and%20XR"
+          },
+          {
+            "type": "DISCOVER_CONSTELLATION",
+            "url": "https://cocivium.github.io/CoAcademy/fronts/"
+          },
+          {
+            "type": "DISCOVER_COTERMS",
+            "url": "https://github.com/CoCivium/CoCivium/blob/main/docs/coterms/README.md"
+          }
+        ],
+        "CoJustify": "Discover relevant knowledge beyond this project without implying endorsement.",
+        "CoCTA": "Optional read-only navigation.",
+        "CoMetaTrain": "Topic and rationale are inspectable; search results require independent evaluation.",
+        "CoEvo": "Revise misleading topics or inaccessible links.",
+        "authority": "NONE"
+      },
+      {
+        "id": "public-context:ifihadapenny.org",
+        "topic": "Small-contribution concepts",
+        "relations": [
+          {
+            "type": "EXPLORE_WEB",
+            "url": "https://duckduckgo.com/?q=Small-contribution%20concepts"
+          },
+          {
+            "type": "EXPLORE_SCHOLARSHIP",
+            "url": "https://scholar.google.com/scholar?q=Small-contribution%20concepts"
+          },
+          {
+            "type": "DISCOVER_CONSTELLATION",
+            "url": "https://cocivium.github.io/CoAcademy/fronts/"
+          },
+          {
+            "type": "DISCOVER_COTERMS",
+            "url": "https://github.com/CoCivium/CoCivium/blob/main/docs/coterms/README.md"
+          }
+        ],
+        "CoJustify": "Discover relevant knowledge beyond this project without implying endorsement.",
+        "CoCTA": "Optional read-only navigation.",
+        "CoMetaTrain": "Topic and rationale are inspectable; search results require independent evaluation.",
+        "CoEvo": "Revise misleading topics or inaccessible links.",
+        "authority": "NONE"
+      },
+      {
+        "id": "public-context:opename.com",
+        "topic": "Human AI collective intelligence portable identity consent collaborative knowledge",
+        "relations": [
+          {
+            "type": "EXPLORE_WEB",
+            "url": "https://duckduckgo.com/?q=Human%20AI%20collective%20intelligence%20portable%20identity%20consent%20collaborative%20knowledge"
+          },
+          {
+            "type": "EXPLORE_SCHOLARSHIP",
+            "url": "https://scholar.google.com/scholar?q=Human%20AI%20collective%20intelligence%20portable%20identity%20consent%20collaborative%20knowledge"
+          },
+          {
+            "type": "DISCOVER_CONSTELLATION",
+            "url": "https://cocivium.github.io/CoAcademy/fronts/"
+          },
+          {
+            "type": "DISCOVER_COTERMS",
+            "url": "https://github.com/CoCivium/CoCivium/blob/main/docs/coterms/README.md"
+          }
+        ],
+        "CoJustify": "Discover relevant knowledge beyond this project without implying endorsement.",
+        "CoCTA": "Optional read-only navigation.",
+        "CoMetaTrain": "Topic and rationale are inspectable; search results require independent evaluation.",
+        "CoEvo": "Revise misleading topics or inaccessible links.",
+        "authority": "NONE"
+      },
+      {
+        "id": "public-context:opename.org",
+        "topic": "Human AI collective intelligence portable identity consent collaborative knowledge",
+        "relations": [
+          {
+            "type": "EXPLORE_WEB",
+            "url": "https://duckduckgo.com/?q=Human%20AI%20collective%20intelligence%20portable%20identity%20consent%20collaborative%20knowledge"
+          },
+          {
+            "type": "EXPLORE_SCHOLARSHIP",
+            "url": "https://scholar.google.com/scholar?q=Human%20AI%20collective%20intelligence%20portable%20identity%20consent%20collaborative%20knowledge"
+          },
+          {
+            "type": "DISCOVER_CONSTELLATION",
+            "url": "https://cocivium.github.io/CoAcademy/fronts/"
+          },
+          {
+            "type": "DISCOVER_COTERMS",
+            "url": "https://github.com/CoCivium/CoCivium/blob/main/docs/coterms/README.md"
+          }
+        ],
+        "CoJustify": "Discover relevant knowledge beyond this project without implying endorsement.",
+        "CoCTA": "Optional read-only navigation.",
+        "CoMetaTrain": "Topic and rationale are inspectable; search results require independent evaluation.",
+        "CoEvo": "Revise misleading topics or inaccessible links.",
+        "authority": "NONE"
+      },
+      {
+        "id": "public-context:orbware.org",
+        "topic": "Compact interface concepts",
+        "relations": [
+          {
+            "type": "EXPLORE_WEB",
+            "url": "https://duckduckgo.com/?q=Compact%20interface%20concepts"
+          },
+          {
+            "type": "EXPLORE_SCHOLARSHIP",
+            "url": "https://scholar.google.com/scholar?q=Compact%20interface%20concepts"
+          },
+          {
+            "type": "DISCOVER_CONSTELLATION",
+            "url": "https://cocivium.github.io/CoAcademy/fronts/"
+          },
+          {
+            "type": "DISCOVER_COTERMS",
+            "url": "https://github.com/CoCivium/CoCivium/blob/main/docs/coterms/README.md"
+          }
+        ],
+        "CoJustify": "Discover relevant knowledge beyond this project without implying endorsement.",
+        "CoCTA": "Optional read-only navigation.",
+        "CoMetaTrain": "Topic and rationale are inspectable; search results require independent evaluation.",
+        "CoEvo": "Revise misleading topics or inaccessible links.",
+        "authority": "NONE"
+      },
+      {
+        "id": "public-context:rickbar.org",
+        "topic": "An evolving interaction surface",
+        "relations": [
+          {
+            "type": "EXPLORE_WEB",
+            "url": "https://duckduckgo.com/?q=An%20evolving%20interaction%20surface"
+          },
+          {
+            "type": "EXPLORE_SCHOLARSHIP",
+            "url": "https://scholar.google.com/scholar?q=An%20evolving%20interaction%20surface"
+          },
+          {
+            "type": "DISCOVER_CONSTELLATION",
+            "url": "https://cocivium.github.io/CoAcademy/fronts/"
+          },
+          {
+            "type": "DISCOVER_COTERMS",
+            "url": "https://github.com/CoCivium/CoCivium/blob/main/docs/coterms/README.md"
+          }
+        ],
+        "CoJustify": "Discover relevant knowledge beyond this project without implying endorsement.",
+        "CoCTA": "Optional read-only navigation.",
+        "CoMetaTrain": "Topic and rationale are inspectable; search results require independent evaluation.",
+        "CoEvo": "Revise misleading topics or inaccessible links.",
+        "authority": "NONE"
+      },
+      {
+        "id": "public-context:rickpublic.com",
+        "topic": "Writing, questions and discussion",
+        "relations": [
+          {
+            "type": "EXPLORE_WEB",
+            "url": "https://duckduckgo.com/?q=Writing%2C%20questions%20and%20discussion"
+          },
+          {
+            "type": "EXPLORE_SCHOLARSHIP",
+            "url": "https://scholar.google.com/scholar?q=Writing%2C%20questions%20and%20discussion"
+          },
+          {
+            "type": "DISCOVER_CONSTELLATION",
+            "url": "https://cocivium.github.io/CoAcademy/fronts/"
+          },
+          {
+            "type": "DISCOVER_COTERMS",
+            "url": "https://github.com/CoCivium/CoCivium/blob/main/docs/coterms/README.md"
+          }
+        ],
+        "CoJustify": "Discover relevant knowledge beyond this project without implying endorsement.",
+        "CoCTA": "Optional read-only navigation.",
+        "CoMetaTrain": "Topic and rationale are inspectable; search results require independent evaluation.",
+        "CoEvo": "Revise misleading topics or inaccessible links.",
+        "authority": "NONE"
+      },
+      {
+        "id": "public-context:startupsboard.com",
+        "topic": "Early-stage project concepts",
+        "relations": [
+          {
+            "type": "EXPLORE_WEB",
+            "url": "https://duckduckgo.com/?q=Early-stage%20project%20concepts"
+          },
+          {
+            "type": "EXPLORE_SCHOLARSHIP",
+            "url": "https://scholar.google.com/scholar?q=Early-stage%20project%20concepts"
+          },
+          {
+            "type": "DISCOVER_CONSTELLATION",
+            "url": "https://cocivium.github.io/CoAcademy/fronts/"
+          },
+          {
+            "type": "DISCOVER_COTERMS",
+            "url": "https://github.com/CoCivium/CoCivium/blob/main/docs/coterms/README.md"
+          }
+        ],
+        "CoJustify": "Discover relevant knowledge beyond this project without implying endorsement.",
+        "CoCTA": "Optional read-only navigation.",
+        "CoMetaTrain": "Topic and rationale are inspectable; search results require independent evaluation.",
+        "CoEvo": "Revise misleading topics or inaccessible links.",
+        "authority": "NONE"
+      },
+      {
+        "id": "public-context:whyhead.com",
+        "topic": "Questions and inquiry",
+        "relations": [
+          {
+            "type": "EXPLORE_WEB",
+            "url": "https://duckduckgo.com/?q=Questions%20and%20inquiry"
+          },
+          {
+            "type": "EXPLORE_SCHOLARSHIP",
+            "url": "https://scholar.google.com/scholar?q=Questions%20and%20inquiry"
+          },
+          {
+            "type": "DISCOVER_CONSTELLATION",
+            "url": "https://cocivium.github.io/CoAcademy/fronts/"
+          },
+          {
+            "type": "DISCOVER_COTERMS",
+            "url": "https://github.com/CoCivium/CoCivium/blob/main/docs/coterms/README.md"
+          }
+        ],
+        "CoJustify": "Discover relevant knowledge beyond this project without implying endorsement.",
+        "CoCTA": "Optional read-only navigation.",
+        "CoMetaTrain": "Topic and rationale are inspectable; search results require independent evaluation.",
+        "CoEvo": "Revise misleading topics or inaccessible links.",
+        "authority": "NONE"
+      },
+      {
+        "id": "public-context:wihead.com",
+        "topic": "An exploratory interface concept",
+        "relations": [
+          {
+            "type": "EXPLORE_WEB",
+            "url": "https://duckduckgo.com/?q=An%20exploratory%20interface%20concept"
+          },
+          {
+            "type": "EXPLORE_SCHOLARSHIP",
+            "url": "https://scholar.google.com/scholar?q=An%20exploratory%20interface%20concept"
+          },
+          {
+            "type": "DISCOVER_CONSTELLATION",
+            "url": "https://cocivium.github.io/CoAcademy/fronts/"
+          },
+          {
+            "type": "DISCOVER_COTERMS",
+            "url": "https://github.com/CoCivium/CoCivium/blob/main/docs/coterms/README.md"
+          }
+        ],
+        "CoJustify": "Discover relevant knowledge beyond this project without implying endorsement.",
+        "CoCTA": "Optional read-only navigation.",
+        "CoMetaTrain": "Topic and rationale are inspectable; search results require independent evaluation.",
+        "CoEvo": "Revise misleading topics or inaccessible links.",
+        "authority": "NONE"
+      }
+    ]
+  }
 }
