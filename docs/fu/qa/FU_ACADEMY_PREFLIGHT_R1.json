@@ -1,0 +1,69 @@
+{
+  "schema": "CoCivium.FU.CoAcademy.StaticGuestReleasePreflight.R1",
+  "observed_utc": "2026-12-17T14:53:01.730Z",
+  "source": {
+    "repository": "CoCivium/CoAcademy",
+    "pull_request": 18,
+    "status": "DRAFT_REVIEW",
+    "path": "docs/fu/index.html",
+    "blob": "7353a0adc38ec11bad8b7bcdfd6909970f623fd3",
+    "upstream_editor_blob": "0d911b97d625d0422f3a7552f4824eab27d79040"
+  },
+  "checks": {
+    "exact_git_blob_index": true,
+    "exact_git_blob_upstream": true,
+    "exact_git_blob_license": true,
+    "exact_git_blob_readme": true,
+    "one_embedded_editor_script": true,
+    "editor_byte_equal_to_upstream": true,
+    "csp_sha256_matches_script": true,
+    "csp_no_connect": true,
+    "csp_no_external_default": true,
+    "csp_no_form_submit": true,
+    "csp_no_object": true,
+    "no_external_scripts": true,
+    "no_tracking_load_markup": true,
+    "noindex_holds_prelaunch": true,
+    "host_request_metadata_disclosed": true,
+    "no_editor_upload_claim_is_scoped": true,
+    "evaluation_public_data_warning": true,
+    "plain_license_link": true,
+    "copy_license_present": true,
+    "pinned_upstream_source_link": true,
+    "pinned_public_product_brief_link": true,
+    "no_model_or_receiver_ack_claim": true,
+    "clear_disclosure_not_global_delete": true,
+    "review_contract_says_not_deployed": true,
+    "review_contract_requires_owner_release": true
+  },
+  "passed": 25,
+  "total": 25,
+  "state": "PASS_SOURCE_ONLY_RELEASE_PREFLIGHT",
+  "script_sha256_base64": "HJWYGbWOx7HfkQLgFXOCRFg+YMDD49hMUTWw+wfOH1o=",
+  "script_exact_upstream": true,
+  "source_lifecycle": "VERIFIED_X2_LOCAL_AND_EXISTING_PUBLIC_GITHUB_PR_SOURCE__NO_NEW_PUBLIC_DEPLOYMENT",
+  "blocked": [
+    "LIVE_GITHUB_PAGES_SERVING_LOCATION_UNVERIFIED",
+    "HUMAN_OPERATOR_RELEASE_APPROVAL_UNPROVEN",
+    "POST_DEPLOY_HTTPS_AND_DOWNLOAD_ACCEPTANCE_UNPROVEN",
+    "HOSTING_REQUEST_LOGGING_POLICY_NOT_AUDITED"
+  ],
+  "nonclaims": [
+    "SOURCE_POLICY_PASS_NE_BROWSER_CSP_ENFORCEMENT",
+    "GITHUB_PR_NE_PUBLIC_SITE_RELEASE",
+    "SINGLE_GITHUB_HOST_NE_REDUNDANT_FEDERATION",
+    "NO_RECEIVER_PICKUP_WITHOUT_EXACT_READPROOF",
+    "LOCAL_IS_NOT_LANDED",
+    "VALIDATION_IS_NOT_ACCEPTANCE",
+    "NO_INTEGRATION_COEX_CANON_RUNTIME_OR_PUBLIC_INFERENCE",
+    "HASHING_IS_NOT_SEMANTIC_INGESTION",
+    "DISCOVERED_SET_IS_NOT_COMPLETE_HISTORY"
+  ],
+  "effects": {
+    "merges": 0,
+    "hosting_changes": 0,
+    "domain_changes": 0,
+    "live_model_calls": 0,
+    "sends": 0
+  }
+}
