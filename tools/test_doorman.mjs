@@ -1,0 +1,8 @@
+// node tools/test_doorman.mjs     Every address in the doorman's book must open a real page, or lead to one that does.
+import fs from "node:fs"; import path from "node:path"; import assert from "node:assert"; import { pathToFileURL } from "node:url";
+const root = path.resolve("docs"), tmp = path.join(fs.mkdtempSync("/tmp/door-"), "w.mjs"); fs.copyFileSync(path.join(root, "_worker.js"), tmp); const W = await import(pathToFileURL(tmp));
+const env = { ASSETS: { fetch: async r => { let p = path.join(root, decodeURIComponent(new URL(r.url).pathname)); if (fs.existsSync(p) && fs.statSync(p).isDirectory()) p = path.join(p, "index.html"); return fs.existsSync(p) ? new Response(fs.readFileSync(p)) : new Response("", { status: 404 }); } } };
+const get = u => W.default.fetch(new Request(u), env);
+for (const h in W.HOME) { const r = await get(`https://${h}/`); assert.equal(r.status, 200, h); const t = await r.text(); for (const [, u] of t.matchAll(/(?:href|src)="([^"#:?]+)"/g)) { const a = await get(new URL(u, `https://${h}/`).href); assert.ok(a.status < 400, `${h} needs ${u}`); } const w = await get(`https://www.${h}/x?y=1`); assert.equal(w.headers.get("location"), `https://${h}/x?y=1`); }
+for (const h in W.SEND) { const r = await get(`https://${h}/`); assert.equal(r.status, 301); assert.ok(!W.SEND[W.SEND[h]], h + " leads in a circle"); }
+assert.equal((await get("https://blabex.org/nothing-here")).status, 404); assert.equal((await get("https://project.pages.dev/")).status, 200); console.log("PASS", Object.keys(W.HOME).length, "addresses open,", Object.keys(W.SEND).length, "lead on");
