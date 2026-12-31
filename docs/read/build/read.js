@@ -50,6 +50,62 @@ function terms() {
 
 const raw = location.search, q = new URLSearchParams(/^\?d%3D/i.test(raw) ? decodeURIComponent(raw) : raw),          // some mail programs encode a link once too often
   path = q.get("d") || ""; let lv = ["1", "2", "3"].includes(q.get("for")) ? q.get("for") : "2", B = [];
+// Editing. Every passage remembers the source it came from. A reader who throws the switch may change any of them; the change lives in their own browser until they offer it.
+// Things worth noticing are said while they type, not afterwards. They are said and never enforced, except that the page itself cannot change until people have agreed.
+let S = [], DEFS = {}, editing = false, FULL = "", E = [];          // S: the passages as the page has them. E: [{was, now, why}]
+const KEY = () => "edits:" + path, keepE = () => { try { E.length ? localStorage.setItem(KEY(), JSON.stringify(E)) : localStorage.removeItem(KEY()); return true; } catch { return false; } };
+const CLEAN = { FORBID_TAGS: ["style", "form", "input", "iframe"], FORBID_ATTR: ["style"] }, mk = (t, x, c) => { const e = document.createElement(t); if (x != null) e.textContent = x; if (c) e.className = c; return e; };
+function cut(text) { const T = marked.lexer(text); DEFS = T.links || {}; return T.filter(t => t.type !== "space" && t.type !== "def").map(t => t.raw.replace(/\s+$/, "")); }
+function html(src) { const T = marked.lexer(src); T.links = { ...DEFS, ...T.links }; return DOMPurify.sanitize(marked.parser(T), CLEAN); }
+export function check(was, now) {
+  const L = [], n = s => s.match(/\d[\d.,]*%?/g) || [], tags = s => [...s.matchAll(TAG)].map(m => m[1]), src = s => (s.match(/\]\(|https?:|\([A-Z][^()]{2,60},? \d{4}[a-z]?\)/g) || []).length, more = now.split(/\s+/).length - was.split(/\s+/).length;
+  if (/\[said|CoSteward\{/.test(was) && was !== now) L.push("Somebody said this. Please answer it below, and leave their words as they are.");
+  const gone = n(was).filter(x => !n(now).includes(x)), come = n(now).filter(x => !n(was).includes(x)); if (gone.length || come.length) L.push(`A number has changed${gone.length ? `, from ${gone.slice(0, 3).join(" and ")}` : ""}${come.length ? ` to ${come.slice(0, 3).join(" and ")}` : ""}. Say in your reason where the new one is from.`);
+  if (src(now) < src(was)) L.push("A source has gone.");
+  const e = s => tags(s).filter(t => t === "EST").length; if (e(now) > e(was) && src(now) <= src(was)) L.push("You say that others have shown this. A link to them would settle it."); else if (tags(now).length < tags(was).length) L.push("A label has gone, so readers cannot tell how sure this is.");
+  if (more >= 25 && src(now) <= src(was) && tags(now).length <= tags(was).length) L.push("This is a good deal of new text. Where is it from? A link, or a label such as [INT] for your own reading.");
+  if (/[\w.+-]+@[\w-]+\.\w+|\b\d{3}[-. ]\d{3}[-. ]\d{4}\b/.test(now) && !/[\w.+-]+@[\w-]+\.\w+|\b\d{3}[-. ]\d{3}[-. ]\d{4}\b/.test(was)) L.push("That looks like somebody's address or number. This will be public.");
+  return L;
+}
+export function diff(a, b) { const A = a.split(/(\s+)/), B2 = b.split(/(\s+)/); if (A.length * B2.length > 4e6) return [["-", a], ["+", b]]; const m = Array.from({ length: A.length + 1 }, () => new Uint16Array(B2.length + 1)); for (let i = A.length - 1; i >= 0; i--) for (let j = B2.length - 1; j >= 0; j--) m[i][j] = A[i] === B2[j] ? m[i + 1][j + 1] + 1 : Math.max(m[i + 1][j], m[i][j + 1]);
+  const o = [], put = (k, x) => o.length && o[o.length - 1][0] === k ? o[o.length - 1][1] += x : o.push([k, x]); let i = 0, j = 0; while (i < A.length || j < B2.length) if (i < A.length && j < B2.length && A[i] === B2[j]) { put("=", A[i++]); j++; } else if (j >= B2.length || (i < A.length && m[i + 1][j] >= m[i][j + 1])) put("-", A[i++]); else put("+", B2[j++]); return o; }
+function changed(e) { const p = mk("div", null, "chg"); for (const [k, x] of diff(e.was, e.now)) p.append(k === "=" ? x : mk(k === "-" ? "del" : "ins", x)); if (e.why) p.append(mk("p", "Why: " + e.why)); return p; }
+
+function build() {          // the page from its passages, with any changes in place
+  const D = $("doc"); D.replaceChildren(); shut();
+  S.forEach((s, i) => { const e = E.find(e => e.was === s), t = document.createElement("div"); t.innerHTML = html(e ? e.now : s); for (const c of [...t.childNodes]) { if (c.nodeType !== 1) { if (!c.data?.trim()) continue; const w = mk("p", c.data); w.dataset.s = i; D.append(w); continue; } c.dataset.s = i; if (e) c.classList.add("ed"); D.append(c); } });
+  B = sort(D); words(D); quiet(D); links(D, path); draw(); if (editing) arm(); tray();
+}
+function arm() { for (const b of $("doc").children) if (b.dataset.s && b.tagName !== "HR") { b.tabIndex = 0; b.classList.add("can"); } }
+function open(i) {
+  document.querySelector(".pen .no")?.click(); const s = S[i], e = E.find(e => e.was === s), at = [...$("doc").children].filter(b => b.dataset.s === String(i)); if (!at.length) return;
+  const p = mk("div", null, "pen"), t = mk("textarea", e ? e.now : s), w = mk("input"), c = mk("ul"), r = mk("div", null, "rw"); t.value = e ? e.now : s; t.setAttribute("aria-label", "The passage"); w.value = e?.why || ""; w.placeholder = "Why? One line."; w.setAttribute("aria-label", "Why?"); w.maxLength = 300; c.setAttribute("role", "status");
+  const fit = () => { t.style.height = "auto"; t.style.height = t.scrollHeight + 4 + "px"; }, look = () => { fit(); const L = check(s, t.value); c.replaceChildren(...L.map(x => mk("li", x))); };
+  const yes = mk("button", "Keep this change"), no = mk("button", "Close", "no"), back = mk("button", "Put it back"); no.onclick = () => { p.remove(); at.forEach(b => b.classList.remove("under")); at[0].focus?.({ preventScroll: true }); };
+  const save = now => { E = E.filter(e => e.was !== s); if (now.trim() !== s.trim()) E.push({ was: s, now: now.trim(), why: w.value.trim() }); keepE(); p.remove(); build(); const b = $("doc").querySelector(`[data-s="${i}"]`); b?.focus({ preventScroll: true }); b?.scrollIntoView({ block: "center" }); };
+  yes.onclick = () => save(t.value); back.onclick = () => save(s); r.append(yes, ...(e ? [back] : []), no); if (e) p.append(changed(e)); p.append(t, c, w, r); at.forEach(b => b.classList.add("under")); at[at.length - 1].after(p); t.oninput = look; look(); t.focus(); p.onkeydown = k => { if (k.key === "Escape") no.click(); };
+}
+async function sha(t) { const h = await crypto.subtle?.digest("SHA-256", new TextEncoder().encode(t)); return h ? [...new Uint8Array(h)].map(x => x.toString(16).padStart(2, "0")).join("").slice(0, 12) : "unknown"; }
+async function letter() {
+  const L = [`An edit offered from [the reader](https://cocivium.github.io/CoAcademy/read/?d=${path}&for=3).`, "", `reader-edit: ${path}`, `page as it was: ${await sha(FULL)}`, ""];
+  E.forEach((e, i) => { const c = check(e.was, e.now); L.push(`### Change ${i + 1}`, "", `**Why:** ${e.why || "(no reason given)"}`, "", "~~~~diff", ...e.was.split("\n").map(x => "- " + x), ...e.now.split("\n").map(x => "+ " + x), "~~~~", ...(c.length ? ["", "Said while it was being written: " + c.join(" ")] : []), ""); });
+  L.push("### Who has looked?", "", "*Three is a good number: a person, an AI of a different make, and somebody inclined to disagree. Best if they look before they read each other. Not a rule.*", "", "- [ ]", "- [ ]", "- [ ]"); return L.join("\n");
+}
+function tray() {
+  const T = $("tray"); T.hidden = !editing; if (!editing) return; const lost = E.filter(e => !S.includes(e.was)), n = E.length; T.replaceChildren(); const m = mk("p", n ? `${n} change${n === 1 ? "" : "s"}, in this browser only.` : "Touch a passage to change it."); m.id = "tm"; T.append(m);
+  if (lost.length) { m.textContent += ` The page has moved on since you wrote ${lost.length === 1 ? "one of them" : lost.length + " of them"}.`; }
+  if (n) { const r = mk("div", null, "rw"), o = mk("button", "Offer them", "go"), c = mk("button", "Copy"), x = mk("button", "Throw them away"); o.onclick = async () => { const b = await letter(), u = "https://github.com/CoCivium/CoCivium/issues/new?title=" + encodeURIComponent("An edit to " + path.split("/").pop()) + "&body="; let long = (u + encodeURIComponent(b)).length > 7500; if (long) { try { await navigator.clipboard.writeText(b); m.textContent = "Too long for a link, so it has been copied. Paste it into the page that opens."; } catch { m.textContent = "Too long for a link. Press Copy, then paste it into the page that opens."; } } window.open(u + encodeURIComponent(long ? "(paste here)" : b), "_blank", "noopener"); };
+    c.onclick = async () => { try { await navigator.clipboard.writeText(await letter()); m.textContent = "Copied. Send it to anybody."; } catch { m.textContent = "This browser would not let us copy."; } }; let sure = 0; x.onclick = () => { if (!sure++) { x.textContent = "Really?"; return; } E = []; keepE(); build(); }; r.append(o, c, x); T.append(r, mk("p", "Offering opens GitHub, where everybody can see it. Nothing leaves until you press the button there, and the page changes only when people agree.", "sm")); }
+  T.append(others);
+}
+const others = mk("div");
+async function neighbours() { try { const r = await (await fetch("https://api.github.com/search/issues?per_page=5&q=" + encodeURIComponent(`repo:CoCivium/CoCivium is:issue is:open in:body "reader-edit: ${path}"`))).json(); others.replaceChildren(); if (r.items?.length) { others.append(mk("p", `${r.total_count} other${r.total_count === 1 ? " offer" : " offers"} for this page:`)); for (const x of r.items) { const a = mk("a", `${x.title}, by ${x.user?.login}`), p = mk("p"); a.href = /^https:\/\/github\.com\//.test(x.html_url) ? x.html_url : "#"; p.append(a); others.append(p); } } } catch { } }
+function mode() {
+  const b = $("sw"), T = mk("div"); T.id = "tray"; T.hidden = true; document.body.append(T); b.hidden = false; try { const k = JSON.parse(localStorage.getItem(KEY()) || "[]"); if (Array.isArray(k)) E = k.filter(e => typeof e?.was === "string" && typeof e?.now === "string").slice(0, 60); } catch { }
+  b.onclick = () => { editing = !editing; b.setAttribute("aria-checked", editing); $("swt").textContent = editing ? "Editing" : "Reading"; document.body.classList.toggle("editing", editing); const y = scrollY; if (editing) { lv = "3"; neighbours(); } build(); scrollTo(0, y); };
+  $("doc").addEventListener("click", e => { if (!editing || e.target.closest("a,button,.pen,textarea,input") || getSelection().toString()) return; const c = e.target.closest("#doc>[data-s]"); if (c) open(+c.dataset.s); }); $("doc").addEventListener("keydown", e => { if (editing && e.key === "Enter" && e.target.matches("#doc>[data-s]")) { e.preventDefault(); open(+e.target.dataset.s); } });
+}
+
 function draw() {
   document.querySelectorAll(".fold").forEach(f => f.remove()); let run = [], hid = {}, n = 0;
   const end = () => { if (!run.length) return; const group = run, k = [...new Set(group.map(b => NAME[b.dataset.k]))], f = document.createElement("button"); f.type = "button"; f.className = "fold"; f.textContent = `${group.length} ${group.length === 1 ? "passage" : "passages"} folded: ${k.join("; ").toLowerCase()}. Open`; f.onclick = () => { group.forEach(b => b.hidden = false); group[0].tabIndex = -1; group[0].focus(); f.remove(); }; group[0].before(f); run = []; };
@@ -62,10 +118,10 @@ async function start() {
   for (const [v, t] of WHAT) { const b = document.createElement("button"); b.type = "button"; b.dataset.v = v; b.textContent = t; b.onclick = () => { lv = v; path ? draw() : list(); }; $("lv").append(b); }
   if (!path) return list(); $("home").hidden = true;
   if (!/^[\w-]+(\/[\w-]+)*\.md$/.test(path)) { $("doc").textContent = "That is not the name of one of our pages."; return; }
-  try { const r = await fetch(RAW + path); if (!r.ok) throw 0; $("doc").innerHTML = DOMPurify.sanitize(marked.parse(await r.text()), { FORBID_TAGS: ["style", "form", "input", "iframe"], FORBID_ATTR: ["style"] }); }
+  try { const r = await fetch(RAW + path); if (!r.ok) throw 0; FULL = await r.text(); S = cut(FULL); }
   catch { $("doc").innerHTML = ""; $("doc").textContent = "This page could not be fetched just now. It is also on GitHub, by the link above."; $("gh").href = HUB + path; return; }
   try { TERMS = await (await fetch("terms.json")).json(); } catch { }
-  B = sort($("doc")); words($("doc")); quiet($("doc")); links($("doc"), path); if ($("doc").querySelector(".qw")) terms(); document.title = ($("doc").querySelector("h1")?.textContent || "A page") + ", CoCivium"; $("bar").hidden = false; draw(); if (location.hash) document.getElementById(location.hash.slice(1))?.scrollIntoView();
+  $("bar").hidden = false; terms(); mode(); build(); if (!$("doc").querySelector(".qw")) $("tw").hidden = true; document.title = ($("doc").querySelector("h1")?.textContent || "A page") + ", CoCivium"; if (location.hash) document.getElementById(location.hash.slice(1))?.scrollIntoView();
 }
 function list() { $("bar").hidden = false; $("count").textContent = "Your choice goes with you to every paper below."; $("gh").parentElement.hidden = true; document.querySelectorAll("#lv button").forEach(b => b.setAttribute("aria-pressed", b.dataset.v === lv)); document.querySelectorAll("#home li a").forEach(a => { const u = new URL(a.href); u.searchParams.set("for", lv); a.href = u.search; }); }
 start();
