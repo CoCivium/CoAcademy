@@ -22,7 +22,7 @@ h1{font-size:clamp(2.4rem,6vw,4.7rem);line-height:1.07;letter-spacing:-.055em;ma
 h1 em{font-style:normal;color:#c6f4df}.lead{font-size:1.1rem;color:#d9e5f5;max-width:58ch}
 .cat-zone{min-width:0;display:grid;place-items:center;gap:5px}
 .cat-button{position:relative;display:block;border:0;border-radius:35%;padding:7px;background:transparent;min-width:170px;max-width:250px;width:100%;transition:transform .25s}
-.cat-button:hover{transform:rotate(-4deg)}.cat-button svg{width:100%;filter:drop-shadow(0 15px 27px #0014)}
+.cat-button:hover{transform:rotate(-4deg)}.cat-button img{width:100%;height:auto;display:block;filter:drop-shadow(0 15px 27px #0014)}
 .cat-button.petted{animation:purr .7s ease-in-out 1}
 @keyframes purr{25%{transform:rotate(-5deg) scale(1.07)}70%{transform:rotate(4deg) scale(1.04)}}
 .cat-status{font-size:.87rem;color:#d6e3f3;text-align:center}
@@ -65,18 +65,7 @@ footer{border-top:1px solid #52698b80;padding:21px 0 32px;color:#c7d5e8;font-siz
 <p class="note">Experiment only: This kitten lives on this webpage, not across Quest apps or devices. No accounts, camera, microphone, location, eye tracking, payments or uploads.</p></div>
 <div class="cat-zone">
 <button id="pet" class="cat-button" type="button" aria-label="Pet BeaxaKitten; a friendly local animation" title="Pet the kitten">
-<svg viewBox="0 0 230 225" role="img" aria-labelledby="kittenDesc"><title id="kittenDesc">A friendly luminous kitten sitting with its tail curled</title>
-<defs><linearGradient id="fur" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#d7fff8"/><stop offset=".65" stop-color="#a9dff0"/><stop offset="1" stop-color="#8c9ddd"/></linearGradient></defs>
-<path d="M143 147q71-5 55 43q-11 20-42 2" fill="none" stroke="#91a7e6" stroke-width="19" stroke-linecap="round"/>
-<ellipse cx="115" cy="171" rx="66" ry="43" fill="#9eb2e6" stroke="#30456e" stroke-width="5"/>
-<path d="M45 84L29 20 82 45Q115 34 148 45L204 20 188 90Q204 144 154 162Q101 181 56 153Q19 130 45 84Z" fill="url(#fur)" stroke="#2b4268" stroke-width="6" stroke-linejoin="round"/>
-<path d="M49 71L42 36 74 55M182 70L191 35 159 55" fill="#e5aede"/>
-<ellipse cx="83" cy="103" rx="9" ry="13" fill="#1c2851"/><ellipse cx="150" cy="103" rx="9" ry="13" fill="#1c2851"/>
-<circle cx="87" cy="99" r="3" fill="white"/><circle cx="153" cy="99" r="3" fill="white"/>
-<path d="M107 121L124 121 115 130Z" fill="#b55d99"/><path d="M115 130q-13 14-28 4m28-4q12 14 28 4" fill="none" stroke="#284162" stroke-width="4" stroke-linecap="round"/>
-<path d="M71 126L22 120m49 15l-46 14m133-23l49-6m-49 15l46 14" stroke="#b7d0ea" stroke-width="3"/>
-<ellipse cx="78" cy="197" rx="26" ry="13" fill="#bdd8f5"/><ellipse cx="148" cy="197" rx="26" ry="13" fill="#bdd8f5"/>
-</svg></button>
+<img src="../art/fluent/kitten.svg" width="230" height="230" alt="A small striped kitten with its tail up"></button>
 <div class="cat-status" role="status" aria-live="polite" id="cat-status">BeaxaKitten is resting. Tap to say hello.</div>
 </div></section>
 <section class="section" aria-labelledby="makeTitle"><h2 id="makeTitle">What shall we invent?</h2><p class="sub">Every great creation begins with a sketch. Choose a path and make one.</p>
@@ -115,7 +104,7 @@ footer{border-top:1px solid #52698b80;padding:21px 0 32px;color:#c7d5e8;font-siz
 <section class="section" aria-labelledby="journalTitle"><h2 id="journalTitle">My creator trail</h2><p class="sub">Earn badges for sketches you choose to keep, not for time spent online. Nothing here measures a person's worth.</p>
 <div class="adv">
 <div class="card"><h3>Badges and looks</h3><div id="badges" class="badges" aria-live="polite"></div><p id="dots">CoDots: 0, pretend local creator points.</p>
-<label for="skin">Kitten look</label><select id="skin"><option value="moon">Moon mist (starter)</option><option value="mint">Mint sparkle (after a sketch)</option><option value="violet">Violet comet (after three paths)</option></select></div>
+<label for="skin">Kitten look</label><select id="skin"><option value="moon">Marmalade (starter)</option><option value="mint">Mint sparkle (after a sketch)</option><option value="violet">Violet comet (after three paths)</option></select></div>
 <div class="card"><h3>Private sketch journal</h3>
 <p class="sub">Only sketches you explicitly save are kept in this browser's storage. No name is required, and clearing browser storage can remove them.</p>
 <ul class="journal" id="journal" aria-label="Saved sketches"></ul>
@@ -123,7 +112,7 @@ footer{border-top:1px solid #52698b80;padding:21px 0 32px;color:#c7d5e8;font-siz
 <p id="journal-status" role="status" aria-live="polite" class="sub"></p>
 </div></div></section>
 <section class="section note" aria-label="Boundaries"><strong>Built for curiosity, not surveillance.</strong> No behavioral analytics or personal scoring. No location, gaze, microphone, camera, push alerts, ads, payments, social sharing, or cloud sync. This is an ordinary responsive browser page with optional local storage, not an installed Quest-wide guardian. Adult guidance is recommended for younger creators. Local browser storage is not a secure vault or cross-device backup.</section>
-</main><footer><div class="wrap"><a href="../">CoAcademy</a> · <a href="../rickbar/?name=NickBar">NickBar status portal</a> · <a href="../coorb/">CoOrbWare visual research</a> · CoCivium prelaunch prototype.</div></footer>
+</main><footer><div class="wrap"><a href="../">CoAcademy</a> · <a href="../rickbar/?name=NickBar">NickBar status portal</a> · <a href="../coorb/">CoOrbWare visual research</a> · CoCivium prelaunch prototype.</div><p>Kitten picture: <a href="https://github.com/CoCivium/CoAcademy/tree/master/docs/art/fluent">Fluent Emoji</a>, by Microsoft, MIT licence.</p></footer>
 <script>
 (function(){
 "use strict";
@@ -157,7 +146,7 @@ $("export").addEventListener("click",()=>{const data=JSON.stringify({format:"coc
 const ideas={drawing:"Drawing can help you design creatures, places, maps, and game characters. Try Worlds or Stories.",building:"Building can help you turn imaginary places into levels, models, or explorable environments. Try Worlds.",rules:"Inventing rules can help you make games fair, surprising, and fun. Try Games.",telling:"Telling stories can help you invent characters, adventures, and videos. Try Stories."};
 document.querySelectorAll("[data-strength]").forEach(b=>b.addEventListener("click",()=>{document.querySelectorAll("[data-strength]").forEach(x=>x.setAttribute("aria-pressed",String(x===b)));$("strength-result").textContent=ideas[b.dataset.strength];}));
 const pet=$("pet"),status=$("cat-status");let count=0;pet.addEventListener("click",()=>{count++;pet.classList.remove("petted");void pet.offsetWidth;pet.classList.add("petted");status.textContent=["Purr. What shall we make?","A good idea starts with curiosity.","Even a tiny sketch can grow into a world."][count%3];setTimeout(()=>pet.classList.remove("petted"),750);});
-$("skin").addEventListener("change",()=>{const colors={moon:"none",mint:"hue-rotate(25deg) saturate(1.25)",violet:"hue-rotate(85deg) saturate(1.3)"};pet.style.filter=colors[$("skin").value]||"none";});
+$("skin").addEventListener("change",()=>{const colors={moon:"none",mint:"hue-rotate(125deg) saturate(.9)",violet:"hue-rotate(240deg)"};pet.style.filter=colors[$("skin").value]||"none";});
 async function detectXR(){const el=$("xr-status");if(!("xr" in navigator)){el.textContent="Immersive VR: WebXR interface not visible to this browser. A different browser or context may support it.";return;}
 if(typeof navigator.xr.isSessionSupported!=="function"){el.textContent="Immersive VR: WebXR API exists, immersive support not checked.";return;}
 try{const supported=await navigator.xr.isSessionSupported("immersive-vr");el.textContent=supported?"Immersive VR: this browser reports support; this kitten page is still a flat prototype.":"Immersive VR: this browser does not report immersive-vr support here.";}catch(e){el.textContent="Immersive VR: support check unavailable or blocked; status unknown.";}}
