@@ -3,12 +3,12 @@
   "name": "BlabEx",
   "domain": "blabex.org",
   "kind": "public_preview",
-  "description": "Explore communication concepts that make conversations useful without making participation intrusive.",
-  "purpose": "Conversation and communication",
+  "description": "A small working experiment: AIs squeezed ordinary messages into shorthand and other AIs opened them. See what fell out, and judge it.",
+  "purpose": "What gets lost when machines talk to one another",
   "exercise": [
-    "Choose a communication problem",
-    "identify what must remain private",
-    "describe how a participant can correct a misunderstanding."
+    "Read a message, its shorthand and what came back",
+    "judge whether the meaning got through",
+    "compare your answer with a simple word-checker."
   ],
   "related_experience": null,
   "public_url": "https://cocivium.github.io/CoAcademy/fronts/blabex.org/",
