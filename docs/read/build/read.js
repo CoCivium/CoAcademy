@@ -23,7 +23,8 @@ function words(root) { const w = document.createTreeWalker(root, NodeFilter.SHOW
 function links(root, path) { const base = new URL(HUB + path); for (const a of root.querySelectorAll("a[href]")) { const h = a.getAttribute("href"); if (h.startsWith("#")) continue; const u = new URL(h, base); const m = u.href.match(/^https:\/\/github\.com\/CoCivium\/CoCivium\/blob\/main\/docs\/([\w./-]+\.md)$/); a.href = m ? "?d=" + m[1] + "&for=" + lv : u.href; } for (const i of root.querySelectorAll("img")) i.src = new URL(i.getAttribute("src"), RAW + path).href;
   for (const h of root.querySelectorAll("h2,h3")) h.id = h.textContent.toLowerCase().replace(/[^\w ]/g, "").trim().replace(/ +/g, "-"); }
 
-const q = new URLSearchParams(location.search), path = q.get("d") || ""; let lv = ["1", "2", "3"].includes(q.get("for")) ? q.get("for") : "2", B = [];
+const raw = location.search, q = new URLSearchParams(/^\?d%3D/i.test(raw) ? decodeURIComponent(raw) : raw),          // some mail programs encode a link once too often
+  path = q.get("d") || ""; let lv = ["1", "2", "3"].includes(q.get("for")) ? q.get("for") : "2", B = [];
 function draw() {
   document.querySelectorAll(".fold").forEach(f => f.remove()); let run = [], hid = {}, n = 0;
   const end = () => { if (!run.length) return; const group = run, k = [...new Set(group.map(b => NAME[b.dataset.k]))], f = document.createElement("button"); f.type = "button"; f.className = "fold"; f.textContent = `${group.length} ${group.length === 1 ? "passage" : "passages"} folded: ${k.join("; ").toLowerCase()}. Open`; f.onclick = () => { group.forEach(b => b.hidden = false); group[0].tabIndex = -1; group[0].focus(); f.remove(); }; group[0].before(f); run = []; };
