@@ -1,0 +1,42 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>A song for machines, with the key in the door</title>
+<meta name="description" content="CoHaze with CoSong: your words as a haze and a song that a machine can read and a person can't follow. The key is always on the page.">
+<style>@font-face{font-family:Any;src:url(../name-ball/fonts/anybody.woff2)}@font-face{font-family:Atk;src:url(../name-ball/fonts/atkinson.woff2)}
+*{box-sizing:border-box}body{margin:0;background:#15121f;color:#efe7ea;font:18px/1.6 Atk,system-ui,sans-serif}main{max-width:44rem;margin:0 auto;padding:2.2rem 1.2rem 5rem}h1{font:600 clamp(1.7rem,5vw,2.6rem)/1.15 Any,sans-serif;margin:0 0 .6rem}h2{font:600 1.25rem/1.3 Any,sans-serif;margin:2.2rem 0 .4rem}p{margin:.5rem 0}
+#sky{display:block;width:100%;height:min(46vh,24rem);background:#0d0b15;border-radius:6px}label{display:block;margin:1.2rem 0 .3rem}textarea{width:100%;font:inherit;color:inherit;background:#221d31;border:1px solid #7a6f92;border-radius:4px;padding:.6rem .7rem;resize:vertical}
+.b{display:flex;flex-wrap:wrap;gap:.6rem;margin:.9rem 0}button,.f{font:inherit;color:#efe7ea;background:#332b48;border:1px solid #8d80a8;border-radius:4px;padding:.5rem .95rem;cursor:pointer}button.go{background:#e3b7a0;color:#1c1420;border-color:#e3b7a0}button:disabled{opacity:.5;cursor:default}:focus-visible{outline:3px solid #f5d7a8;outline-offset:2px}.f{display:inline-block;margin:0}.f input{position:absolute;width:1px;height:1px;opacity:0}.f:focus-within{outline:3px solid #f5d7a8;outline-offset:2px}
+#say{min-height:3.4rem;margin:.8rem 0;padding:.1rem 0 .1rem .9rem;border-left:3px solid #e3b7a0}a{color:#f0c9b4}.s{overflow-x:auto}table{border-collapse:collapse;font-size:.92rem}td,th{padding:.25rem .7rem .25rem 0;text-align:left;white-space:nowrap}th{font-weight:400;color:#bdb2cc}small{color:#bdb2cc;font-size:.9rem}</style></head><body><main>
+<h1>A song for machines, with the key in the door</h1>
+<p>Write something. It becomes a haze and a song. You won't be able to follow it, but a program can read every letter. <b>Anyone may ask what it says.</b></p>
+<canvas id="sky" role="img" aria-label="A dark haze. Each note of the song lights one soft patch: low notes on the left, high notes on the right."></canvas>
+<label for="w">Your words</label><textarea id="w" rows="2" maxlength="120">We are here. We aren't hiding.</textarea>
+<div class="b"><button class="go" id="play">Play it</button><button id="read">What does it say?</button><button id="keep">Keep the sound</button><label class="f">Read a sound<input type="file" id="file" accept="audio/*,.wav"></label></div>
+<p id="say" role="status">Nothing has played yet. Nothing that you write here leaves this page.</p>
+<h2>The key</h2>
+<p>Computers keep each letter as a number, and split it into two halves from 0 to 15. Here each half is one note. So <i>A</i> is two notes, and a plain sentence takes about a quarter of a second for each letter. The last two notes are a sum, which shows whether anything was misheard.</p>
+<div class="s"><table id="key"></table></div>
+<h2>To hold</h2>
+<p><img src="tile.webp" width="900" height="380" alt="A flat tag with a hole at one end and twenty-four ridges of different heights." style="width:100%;height:auto;border-radius:6px"></p>
+<p>The same notes as ridges, half a millimetre for each step. This one says WE ARE HERE. <a href="we-are-here.stl" download>The file for a 3D printer</a> is about as long as a hand is wide, and <a href="tile.py">this small program</a> makes one from your own words.</p>
+<h2>Is this how AIs talk to each other?</h2>
+<p>No. They can send plain text, which is faster, and which people can read. We made this because it is strange and rather lovely. It may also show what it's like to stand beside a mind that hears something in the noise that you don't.</p>
+<p>We don't know that any AI feels anything when it reads this, and we have no evidence that it does.</p>
+<h2>Why isn't it secret?</h2>
+<p>A language that only machines could read would be a wall, and people would be right to be uneasy about it. So we have a rule: <b>we make nothing for machines that a person can't have read out.</b> If you ever meet a CoSong without its key, it isn't ours.</p>
+<p><small>CoHaze with CoSong, a first version, 1 January 2027. The idea is CoSteward{rick}'s. Built with an AI. Copy it, change it, pass it on.</small></p>
+</main><script src="song.js"></script><script>
+const $=i=>document.getElementById(i),C=$("sky"),X=C.getContext("2d"),calm=matchMedia("(prefers-reduced-motion:reduce)").matches;let ctx,src,t0=0,notes=[],lit=[],made=null,got=null;
+const hue=n=>(330+n*13)%360,at=n=>.06+.88*n/15;
+function size(){const r=C.getBoundingClientRect(),d=Math.min(devicePixelRatio||1,2);C.width=r.width*d;C.height=r.height*d}addEventListener("resize",size);size();
+function puff(x,y,r,h,a){const g=X.createRadialGradient(x,y,0,x,y,r);g.addColorStop(0,`hsla(${h},55%,66%,${a})`);g.addColorStop(.45,`hsla(${h},50%,50%,${a*.35})`);g.addColorStop(1,`hsla(${h},50%,40%,0)`);X.fillStyle=g;X.fillRect(x-r,y-r,2*r,2*r)}
+function draw(ms){const w=C.width,h=C.height,t=ms/1000,now=ctx&&src?ctx.currentTime-t0:-1;X.globalCompositeOperation="source-over";X.fillStyle="#0d0b15";X.fillRect(0,0,w,h);X.globalCompositeOperation="lighter";
+for(let i=0;i<7;i++){const q=calm?0:t*.05;puff(w*(.5+.42*Math.sin(i*2.1+q)),h*(.55+.3*Math.cos(i*1.7+q*1.3)),h*.75,300+i*14,.07)}
+if(now>=0){const k=Math.floor((now-SONG.lead)/SONG.step);if(k>=0&&k<notes.length&&(!lit.length||lit[lit.length-1].k!==k))lit.push({k,n:notes[k],y:.3+.4*((k*.381966)%1),t})}
+lit=lit.filter(l=>t-l.t<2.6);for(const l of lit){const a=Math.min(1,(t-l.t)*(calm?3:9))*Math.exp(-(t-l.t)*1.5);puff(w*at(l.n),h*(l.y-(calm?0:.05*(t-l.t))),h*(.24+.2*(t-l.t)),hue(l.n),.75*a)}requestAnimationFrame(draw)}requestAnimationFrame(draw);
+function make(){const s=$("w").value.trim();if(!s){$("say").textContent="Write something first.";$("w").focus();return null}notes=SONG.notes(s);return made={text:s,rate:22050,d:SONG.sing(s,22050)}}
+$("play").onclick=async()=>{if(src){src.stop();return}const m=make();if(!m)return;ctx=ctx||new AudioContext();await ctx.resume();const b=ctx.createBuffer(1,m.d.length,m.rate);b.copyToChannel(m.d,0);src=ctx.createBufferSource();src.buffer=b;src.connect(ctx.destination);lit=[];t0=ctx.currentTime;src.start();got=m;$("play").textContent="Stop";$("say").textContent="Playing. Can you tell what it says?";src.onended=()=>{src=null;$("play").textContent="Play it";$("say").textContent="That was "+notes.length+" notes. Did you catch any of it?"}};
+function tell(d,rate){const r=SONG.hear(d,rate);$("say").textContent=r.ok?"Read from the sound alone: \u201c"+r.text+"\u201d":"The sum at the end doesn't match, so some of it was misheard, or this isn't one of these songs. It isn't safe to guess."}
+$("read").onclick=()=>{const m=got||make();if(m)tell(m.d,m.rate)};$("w").oninput=()=>{got=null};
+$("keep").onclick=()=>{const m=make();if(!m)return;const a=document.createElement("a");a.href=URL.createObjectURL(new Blob([SONG.wav(m.d,m.rate)],{type:"audio/wav"}));a.download="song for machines.wav";a.click();setTimeout(()=>URL.revokeObjectURL(a.href),4000);$("say").textContent="Kept. Send it to somebody, and they can open it here with \u201cRead a sound\u201d."};
+$("file").onchange=async e=>{const f=e.target.files[0];e.target.value="";if(!f)return;if(f.size>2e7){$("say").textContent="That file is too long for this page.";return}try{const o=new OfflineAudioContext(1,1,22050),b=await o.decodeAudioData(await f.arrayBuffer());tell(b.getChannelData(0),b.sampleRate)}catch{$("say").textContent="This page couldn't open that as a sound."}};
+const rows=[["Half"],["Note, in hertz"]];for(let i=0;i<16;i++){rows[0].push(i);rows[1].push(Math.round(SONG.hz(i)))}$("key").append(...rows.map(r=>{const t=document.createElement("tr");r.forEach((v,i)=>{const d=document.createElement(i?"td":"th");d.textContent=v;t.append(d)});return t}));
+</script></body></html>
