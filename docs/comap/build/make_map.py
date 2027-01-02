@@ -14,7 +14,7 @@ plain = lambda s: " ".join(re.sub(r"[*_`>#|]", "", re.sub(r"!?\[([^\]]*)\]\([^)]
 def cut(s, n): return s if len(s) <= n else s[:n].rsplit(" ", 1)[0] + "..."
 N, E, DEEP, SAYS = [], {}, [], []
 for i, f in enumerate(F):
-    t = open(f, encoding="utf-8", errors="ignore").read(); t = re.sub(r"^---\n.*?\n---\n", "", t, flags=re.S); h = re.search(r"^#\s+(.+)$", t, re.M); title = plain(h[1]) if h else os.path.basename(f)[:-3].replace("_", " ")
+    t = open(f, encoding="utf-8", errors="ignore").read(); t = re.sub(r"^---\n.*?\n---\n", "", t, flags=re.S); t = re.sub(r"^\[!\[A small map of this page's place.*$", "", t, flags=re.M); h = re.search(r"^#\s+(.+)$", t, re.M); title = plain(h[1]) if h else os.path.basename(f)[:-3].replace("_", " ")
     body = [plain(p) for p in re.split(r"\n\s*\n", t) if not re.match(r"\s*(#|\||```|[-*] |>|<|\*[^*]|\*\*[A-Z][^*]*:\*\*)", p)]; first = next((p for p in body if len(p.split()) >= 10), "")
     N.append({"t": cut(re.sub(r"\s*\(?R\d+\)?$", "", title), 80), "f": f, "c": f.split("/")[1] if f.count("/") > 1 else "Front page", "b": born.get(f, day), "s": cut(first, 220)})
     bits = re.split(r"^#{2,4}\s+(.+)$", re.sub(r"```.*?```", "", t, flags=re.S), flags=re.M); count = lambda x: len(re.findall(r"[.!?](?:\s|$)", x))          # the parts of the page, and how many sentences each holds
