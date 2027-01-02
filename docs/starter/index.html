@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Site name</title>
+  <meta name="description" content="One plain sentence: what this site is for.">
+  <link rel="canonical" href="https://example.org/">
+  <link rel="alternate" type="text/markdown" href="index.md" title="The same page, as plain text for AIs and builders">
+  <link rel="describedby" type="application/json" href=".well-known/cocivium-node.json">
+  <link rel="stylesheet" href="family.css">
+  <link rel="stylesheet" href="site.css">
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"WebPage","name":"Site name","description":"One plain sentence: what this site is for.","inLanguage":"en","url":"https://example.org/","isPartOf":{"@type":"WebSite","name":"CoCivium family","url":"https://cocivium.org/"},"license":"https://creativecommons.org/licenses/by/4.0/"}
+  </script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to the page</a>
+  <div class="wrap">
+    <header class="top">
+      <a class="brand" href="./">Site name</a>
+      <nav aria-label="Main"><a href="#what">What</a> · <a href="#evidence">Evidence</a> · <a href="#improve">Improve it</a></nav>
+    </header>
+
+    <main id="main">
+      <section class="hero">
+        <div>
+          <h1>Site name</h1>
+          <p class="lead">One plain sentence: what this site is for.</p>
+          <div class="actions">
+            <a class="button" id="act" href="#what">Do the one thing</a>
+            <a class="button quiet" href="https://cocivium.org/">The family this belongs to</a>
+          </div>
+        </div>
+        <img src="picture-to-come.svg" width="800" height="560" alt="A picture will go here: made at home and chosen by a review panel">
+      </section>
+
+      <section id="what">
+        <h2>What it is, in three lines</h2>
+        <p>Line one. Line two. Line three.</p>
+        <!-- 3. The moving thing. Uncomment when film.mp4, film.vtt and poster.jpg are here. Never autoplay with sound.
+        <figure class="film">
+          <video controls preload="none" poster="poster.jpg" width="1280" height="720">
+            <source src="film.mp4" type="video/mp4">
+            <track kind="subtitles" src="film.vtt" srclang="en" label="English" default>
+          </video>
+          <figcaption>Forty seconds, made with AI at home. The tools are named in the notes.</figcaption>
+        </figure> -->
+      </section>
+
+      <section id="evidence">
+        <h2>The evidence behind this</h2>
+        <details>
+          <summary>What is true, and where to check it</summary>
+          <p>Each claim, with the page or source that shows it.</p>
+        </details>
+        <details>
+          <summary>What is only hoped, so far</summary>
+          <p>Said plainly, so that nobody mistakes a hope for a result.</p>
+        </details>
+      </section>
+
+      <section aria-labelledby="family">
+        <h2 id="family">Other ways this could work</h2>
+        <ul class="siblings">
+          <li><a href="https://cocivium.org/">CoCivium</a></li>
+          <li><a href="https://cocivium.github.io/CoAcademy/">CoAcademy</a></li>
+        </ul>
+      </section>
+    </main>
+
+    <footer class="foot" id="improve">
+      <p class="improve">See something to make better, on this page or in what it's trying to do? <a href="https://github.com/CoCivium/CoAcademy/issues/new">Tell us</a>, or <a href="https://github.com/CoCivium/CoAcademy">make your own copy</a>.</p>
+      <p>A preview, not a working service yet. Words and pictures: CC BY 4.0. Code: MIT. For AIs and builders: <a href="index.md">this page as plain text</a> and <a href=".well-known/cocivium-node.json">its node card</a>.</p>
+    </footer>
+  </div>
+</body>
+</html>

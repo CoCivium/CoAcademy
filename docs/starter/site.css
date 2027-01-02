@@ -1,0 +1,10 @@
+/* This site's own face (R0). Only these four things change from site to site.
+   1. Ground and accent. Check the pair with the contrast probe before shipping. */
+:root {
+  --ground: #211a17;
+  --accent: #f0a35a;
+  --accent-ink: #211a17;
+}
+/* 2. Picture: hero.jpg beside this file (made at home, chosen by a panel). Until then, picture-to-come.svg.
+   3. Moving thing: film.mp4 + film.vtt + poster.jpg, 30 to 60 seconds, from the weekly film round. Never autoplay with sound.
+   4. Sound: only behind a play button. Nothing starts by itself. */

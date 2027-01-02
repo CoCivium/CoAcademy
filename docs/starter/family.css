@@ -1,0 +1,47 @@
+/* CoCivium family theme (R0). Shared by every site. Taken from the CoWall ("One look", docs/UX/ONE_LOOK_R0.md in CoCivium).
+   A site changes only the four groups of variables in its own site.css. Mend this file once, and every site is mended. */
+:root {
+  /* 1. Ground and accent (each site overrides these). Every pair is checked by the contrast probe before it ships. */
+  --ground: #211a17;      /* the dark: warm rock */
+  --panel: #2b2220;
+  --ink: #f3e6d3;         /* the bone, for words */
+  --quiet: #d8c8b2;
+  --accent: #f0a35a;      /* the ember */
+  --accent-ink: #211a17;  /* words on the accent */
+  --line: #6a5a52;
+  /* 2. Picture, 3. moving thing, 4. sound: set per site in site.css as paths, not here. */
+  --read: "Atkinson Hyperlegible", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --big: "Anybody", "Atkinson Hyperlegible", system-ui, sans-serif;
+  --gap: clamp(16px, 3vw, 28px);
+  --wrap: 68rem;
+}
+* { box-sizing: border-box; }
+html { color-scheme: dark; }
+body { margin: 0; background: var(--ground); color: var(--ink); font: 1.0625rem/1.65 var(--read); }
+a { color: var(--accent); text-underline-offset: .18em; }
+a:focus-visible, button:focus-visible, summary:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; border-radius: 4px; }
+.skip { position: absolute; left: -999px; top: 8px; }
+.skip:focus { left: 8px; background: var(--accent); color: var(--accent-ink); padding: 8px 12px; z-index: 9; }
+.wrap { max-width: var(--wrap); margin: 0 auto; padding: 0 var(--gap); }
+header.top { display: flex; align-items: center; justify-content: space-between; gap: var(--gap); padding: var(--gap) 0; }
+.brand { font: 800 1.25rem/1 var(--big); color: var(--ink); text-decoration: none; letter-spacing: -.02em; }
+h1, h2 { font-family: var(--big); line-height: 1.08; letter-spacing: -.03em; }
+h1 { font-size: clamp(2.2rem, 6vw, 4.2rem); margin: .2em 0 .3em; }
+h2 { font-size: clamp(1.5rem, 3.5vw, 2.2rem); margin: 1.6em 0 .5em; }
+.hero { display: grid; gap: var(--gap); grid-template-columns: 1.1fr 1fr; align-items: center; padding: var(--gap) 0 calc(var(--gap) * 2); }
+.hero img { width: 100%; height: auto; border-radius: 18px; display: block; background: var(--panel); }
+.lead { font-size: 1.2rem; color: var(--quiet); max-width: 36em; }
+.button { display: inline-flex; align-items: center; min-height: 48px; padding: 0 22px; border-radius: 999px; font-weight: 700; text-decoration: none; background: var(--accent); color: var(--accent-ink); }
+.button.quiet { background: transparent; color: var(--ink); border: 1px solid var(--line); }
+.actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 18px; }
+figure.film { margin: 0; }
+figure.film video { width: 100%; border-radius: 14px; background: #000; }
+figure.film figcaption { color: var(--quiet); font-size: .95rem; margin-top: 6px; }
+details { background: var(--panel); border: 1px solid var(--line); border-radius: 14px; padding: 14px 18px; margin: 12px 0; }
+details summary { cursor: pointer; font-weight: 700; min-height: 32px; }
+.siblings { display: flex; flex-wrap: wrap; gap: 10px; padding: 0; list-style: none; }
+.siblings a { display: inline-block; padding: 8px 14px; border: 1px solid var(--line); border-radius: 999px; color: var(--ink); text-decoration: none; }
+footer.foot { border-top: 1px solid var(--line); margin-top: calc(var(--gap) * 2); padding: var(--gap) 0 calc(var(--gap) * 2); color: var(--quiet); font-size: .95rem; }
+footer.foot .improve { color: var(--ink); font-size: 1.05rem; }
+@media (max-width: 760px) { .hero { grid-template-columns: 1fr; } }
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; scroll-behavior: auto !important; } }

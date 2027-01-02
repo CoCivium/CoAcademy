@@ -1,0 +1,16 @@
+{
+  "schema": "cocivium-node/R0",
+  "name": "Site name",
+  "purpose": "One plain sentence: what this site is for.",
+  "family": "https://cocivium.org/",
+  "status": "preview",
+  "human_front": "./",
+  "synth_twin": "./index.md",
+  "forked_from": null,
+  "fork_here": "https://github.com/CoCivium/CoAcademy",
+  "forks_known": "https://github.com/CoCivium/CoAcademy/forks",
+  "improve_here": "https://github.com/CoCivium/CoAcademy/issues/new",
+  "lessons": "./lessons.jsonl",
+  "payback": { "enabled": false, "note": "This node shows where a payment could go, and chooses not to take one." },
+  "licence": { "text_and_media": "CC BY 4.0", "code": "MIT" }
+}
